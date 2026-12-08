@@ -841,6 +841,21 @@ SHA512: bc7b9f57ec42f71c7bc833a5937f049f4e1ca7df7c34a2a52a401629a6d17a543e7a9246
 Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
 Description: Library for configuring and customizing font access
 
+Package: foot
+Architecture: aarch64
+Version: 1.28.0
+Maintainer: @termux
+Installed-Size: 1224
+Depends: libandroid-support, fontconfig, freetype, libfcft, libpixman, libwayland, libxkbcommon, utf8proc
+Filename: pool/main/foot_1.28.0_aarch64.deb
+Size: 279136
+MD5sum: 0deb172878d880bfff486889b552e973
+SHA1: 30ff90104ed538e9cf5bd981b0fc47bc5559983b
+SHA256: d44b87ee0e37c725e390b49f710081654913a1cb5629d97c8b453afbde7dacb8
+SHA512: 867bb463b8c6b84bcf2d57e5cf9efaa0c0115fae4f8ee72cd38ed9a64c010e3075a740d8f1704395e81b698d4b059fdeb139f0fdb8412223bf3a05adf0809a15
+Homepage: https://codeberg.org/dnkl/foot
+Description: Fast, lightweight and minimalistic Wayland terminal emulator
+
 Package: freetype-static
 Architecture: aarch64
 Version: 2.15.0
@@ -2408,6 +2423,21 @@ SHA256: 222928b0cde0cf533b287f4ebcd08d3caa9304323dcd795a8604fafff12fcebc
 SHA512: 1db9efa1edf3394481981023b251761cc501a4b7bfe3495376c25a87ef8da96ada3a63e22bfc5dd4b0c11e7c40163860401ea15146f6e4e21f7250437ed116f9
 Homepage: https://libexpat.github.io/
 Description: XML parsing C library
+
+Package: libfcft
+Architecture: aarch64
+Version: 3.3.1-1
+Maintainer: @termux
+Installed-Size: 288
+Depends: fontconfig, freetype, harfbuzz, libpixman, utf8proc
+Filename: pool/main/libfcft_3.3.1-1_aarch64.deb
+Size: 71232
+MD5sum: cf10ae3775037dccf3d518d07b450404
+SHA1: 87c3b8a3fcf0e9e5165b5a0c198dbf091d00c4a0
+SHA256: d0b6d0931d079679fc93d37caae6daa2d9141894a4e9e1cf95d85899dcba9543
+SHA512: cbe5733cf416418e17223e4d993a8b81b584484711a6ebb7780dda06c15a37e26bfb1c5c3ce4eb0a73f1e5443401ff7998f29d7d8c0491707af1a73ff7e213d9
+Homepage: https://codeberg.org/dnkl/fcft
+Description: A small font loading and glyph rasterization library
 
 Package: libfdisk
 Architecture: aarch64
@@ -6087,6 +6117,37 @@ SHA256: 0e105f13fa1e0185bf00d4dd555059fb2f4c78a7caeaa87e56bc93fbdf3af5ad
 SHA512: c7cf373b1ed65f40756fa2848f45c6ca4c42e5b05f6935ee448f4c625ddd4a9dde7fb35c84b0da2ff57a9a207ba12e2588e646c53933b74930acc8e63a405e3b
 Homepage: https://www.gnu.org/software/texinfo/
 Description: Update or create index file from all installed info files in directory
+
+Package: utf8proc-static
+Architecture: aarch64
+Version: 2.12.0
+Maintainer: @termux
+Installed-Size: 380
+Depends: utf8proc (= 2.12.0)
+Filename: pool/main/utf8proc-static_2.12.0_aarch64.deb
+Size: 50376
+MD5sum: 5df734847af3141184be0bd98b436f62
+SHA1: b6c14788284445e903fdca78ea204a17b29af232
+SHA256: 53b8160de10ffd90831f1dd529e2911ec0fe2bc35bd05cc90ba35e4e4093cadc
+SHA512: 2cca638919db3e90ff8e537bb3c437a3c1486d83dcb10b6cd4129da4fb608ef8a1057ab7dd1da59c749f5dcd30a30927a5e48548bd5590ca1e75c662d67622d0
+Homepage: https://github.com/JuliaLang/utf8proc
+Description: Static libraries for utf8proc
+
+Package: utf8proc
+Architecture: aarch64
+Version: 2.12.0
+Maintainer: @termux
+Installed-Size: 448
+Breaks: utf8proc-dev
+Replaces: utf8proc-dev
+Filename: pool/main/utf8proc_2.12.0_aarch64.deb
+Size: 61432
+MD5sum: d03ea7266ec53300105343b2299238ea
+SHA1: 3f2b40f9fca31b13b77041eebb9e9d5ce94915f4
+SHA256: bf51732f69bc6a197060c166e31cf08bcee3e4a9633cab859575a255ded175e6
+SHA512: 63a0d9e165d321308db14acda9b6170e57ceef0d5e4213a3eb52c5bd7072301c9ab5f1c0fffbfd2df27ebc9f9bd4d42e00f35eba7e7769ce052abcb5384c7663
+Homepage: https://github.com/JuliaLang/utf8proc
+Description: Library for processing UTF-8 Unicode data
 
 Package: util-linux-static
 Architecture: aarch64
