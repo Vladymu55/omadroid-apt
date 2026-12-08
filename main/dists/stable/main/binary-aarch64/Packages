@@ -126,6 +126,21 @@ Description: A very light linux rendering backend library (with dev.omadroid And
 
 Package: aquamarine
 Architecture: aarch64
+Version: 0.16.0-3
+Maintainer: dev.omadroid
+Installed-Size: 1844
+Depends: hyprutils, libc++, libdisplay-info, libdrm, libinput, libpixman, libseat, libudev-zero, libwayland, mesa
+Filename: pool/main/aquamarine_0.16.0-3_aarch64.deb
+Size: 404332
+MD5sum: 112862a7831ff453d795257d5d4c5e9c
+SHA1: 8280d0ceaec2703f0d3a20d817ce718b5656405f
+SHA256: 3d9a91fa563f671718a595a00dd18a2380b914a79df4d4c16a3d480fad5a65e9
+SHA512: 9661df5940e1b26d7accc8972cce507bddfc2197295bdf0b7a9edd608f4e920e970eb5e9f7808f7d6f47b4e502a19fe0d2b10c4a3627598a220617b2640c2339
+Homepage: https://github.com/hyprwm/aquamarine
+Description: A very light linux rendering backend library (with dev.omadroid Android backend)
+
+Package: aquamarine
+Architecture: aarch64
 Version: 0.16.0
 Maintainer: dev.omadroid
 Installed-Size: 1748
