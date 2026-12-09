@@ -96,6 +96,21 @@ Description: Front-end for the dpkg package manager
 
 Package: aquamarine
 Architecture: aarch64
+Version: 0.16.0-11
+Maintainer: dev.omadroid
+Installed-Size: 1852
+Depends: hyprutils, libc++, libdisplay-info, libdrm, libinput, libpixman, libseat, libudev-zero, libwayland, mesa
+Filename: pool/main/aquamarine_0.16.0-11_aarch64.deb
+Size: 407756
+MD5sum: 9a4552671d0a089edc0c546712ead480
+SHA1: 27f7552170dede679b3fe3c6506b0753b66e536e
+SHA256: c7dbae0964b1abcfca4d550c0e99ae594a875bb77206cd79e44bbe11c87dcdb8
+SHA512: 4d4d6a2f04acc0c4f2973b854f0bc58719caaaf3a3af67387306820462b9c34c95cd7d5e43f54298fcede678df5252bb22eea5291500a8700e2a191c202a67fd
+Homepage: https://github.com/hyprwm/aquamarine
+Description: A very light linux rendering backend library (with dev.omadroid Android backend)
+
+Package: aquamarine
+Architecture: aarch64
 Version: 0.16.0-1
 Maintainer: dev.omadroid
 Installed-Size: 1760
