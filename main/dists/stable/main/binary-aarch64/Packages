@@ -141,6 +141,21 @@ Description: A very light linux rendering backend library (with dev.omadroid And
 
 Package: aquamarine
 Architecture: aarch64
+Version: 0.16.0-12
+Maintainer: dev.omadroid
+Installed-Size: 1856
+Depends: hyprutils, libc++, libdisplay-info, libdrm, libinput, libpixman, libseat, libudev-zero, libwayland, mesa
+Filename: pool/main/aquamarine_0.16.0-12_aarch64.deb
+Size: 409264
+MD5sum: 3e84a530b48b17566c5015ad61f2a2e5
+SHA1: af0dfc7ea474b3527032e8b1a66d365b98c5f628
+SHA256: 7313d28a872807d57aea73feed893b4566a849aca59b7c1362426933b71d67c0
+SHA512: 23708a94ab8865a3007c8950186d47a245c8ee1ef7e6a62dd4d1d3f104f97a63de659b59cbe88c701299ee0f520514d68bb0abf0ecaad6e925bc77bc408a37ca
+Homepage: https://github.com/hyprwm/aquamarine
+Description: A very light linux rendering backend library (with dev.omadroid Android backend)
+
+Package: aquamarine
+Architecture: aarch64
 Version: 0.16.0-1
 Maintainer: dev.omadroid
 Installed-Size: 1760
@@ -1514,6 +1529,21 @@ MD5sum: 35b5a60b368b7e55e29783caaff314f5
 SHA1: 258729a24f58a8e934d460e4e200c2ffa5cb2d7c
 SHA256: 8e87f7927df6a9e6ce86eee7f33d395d3692c533fbbe53d32f127b6a480fd1ce
 SHA512: 6283d91a02a0f368f28be1606e498af902d3c736cef013863b854eb58546dbf47787556d5fed441ef0af0e31a00ec36f7410672cda49187a4f4cf6729eae9d26
+Homepage: https://hypr.land
+Description: Dynamic tiling Wayland compositor, as a library for the dev.omadroid app
+
+Package: hyprland
+Architecture: aarch64
+Version: 0.57.2-6
+Maintainer: dev.omadroid
+Installed-Size: 81276
+Depends: abseil-cpp, aquamarine, glib, glslang, hyprcursor, hyprgraphics, hyprlang, hyprutils, hyprwire, libandroid-execinfo, libandroid-glob, libc++, libcairo, libcanberra, libdrm, libei, libinput, libmuparser, libpixman, libre2, libuuid, libwayland, libxcursor, libxkbcommon, littlecms, lua55, mesa, pango, spirv-tools
+Filename: pool/main/hyprland_0.57.2-6_aarch64.deb
+Size: 52223904
+MD5sum: 8c8f9255c46894031ccc90663ef2c1a0
+SHA1: 1a8a3bbe84bd6b7b4f4c99b08a3cbfd201c590a4
+SHA256: eac5214a99eda21a37ac336f9736e0b985f3f4aa98d90964c5f8bc4a6e5d40eb
+SHA512: 9fdc850bdad9aa77645329519272ddb3840bb7ad32992dad9f12842ed783a392e60efea4c9fb6080d341760bb24345ac0e5d964943bae0ddbea19d3a56b07361
 Homepage: https://hypr.land
 Description: Dynamic tiling Wayland compositor, as a library for the dev.omadroid app
 
