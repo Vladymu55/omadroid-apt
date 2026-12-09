@@ -46,6 +46,21 @@ Description: GNOME standard icons
 
 Package: alacritty
 Architecture: aarch64
+Version: 0.17.0-1
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 8008
+Depends: fontconfig, freetype, libxcursor, libxi, libxrandr
+Filename: pool/main/alacritty_0.17.0-1_aarch64.deb
+Size: 2096476
+MD5sum: 35c85423b6329531bde51dce8af32587
+SHA1: 4116e05cb74a8f58fd6ed60e6941c7492d125c02
+SHA256: c52397c8afa98ba6a4b5db4cf638719809843c03a05b071107615a40dd71daf4
+SHA512: 9e1563e7040b0346f21191e9284af44cc5d2809ab0a6f87fb50973337bef30311cf6d24440b48ac0116bbc66443a89f43440c9b1ce68b7f47b466a47b2872ce4
+Homepage: https://alacritty.org/
+Description: A fast, cross-platform, OpenGL terminal emulator
+
+Package: alacritty
+Architecture: aarch64
 Version: 0.17.0
 Maintainer: Joshua Kahn <tom@termux.dev>
 Installed-Size: 8008
@@ -5224,6 +5239,21 @@ MD5sum: bb61116ed126220a4be27899d578d762
 SHA1: 783e8912a0827b7d63c9148b27b2d2c9bf6e1239
 SHA256: d73185ff4d75e61fa5bfbc7719b556f7531619f1fdd673563c09a09b03e26e17
 SHA512: c695d47c69e6a0ee14e78c1485cb5cb38fb2c6b9001431510d7f4d35860112faf9df76215af73e7f45d7f59e1a0c8f032227e815a42a612cd014e1603d15edf2
+Homepage: https://github.com/Vladymu55/omadroid-packages
+Description: EGL vendor for glvnd: OpenGL ES on Wayland through Android's own GPU driver (omadroid)
+
+Package: omadroid-egl
+Architecture: aarch64
+Version: 0.1.2
+Maintainer: omadroid
+Installed-Size: 80
+Depends: libglvnd, libwayland
+Filename: pool/main/omadroid-egl_0.1.2_aarch64.deb
+Size: 9416
+MD5sum: 4ac1fb85ba6d64bd47429cd39492d99c
+SHA1: f0753c5e7e3b7fd5de8b512594f2656dc27c7b85
+SHA256: 27534ab60ee79085330a048bd241e3e93afeaf30a7ee206dba5dbefc88a7f90d
+SHA512: 17dbbb613668fe4aa1118aa473d5f5f956c591c8e8a8f4e54bedc954f83ba5d094e482c1cb1990fa0796df15a81051c3a315edede8e5cbe5f3036e4722c28cf5
 Homepage: https://github.com/Vladymu55/omadroid-packages
 Description: EGL vendor for glvnd: OpenGL ES on Wayland through Android's own GPU driver (omadroid)
 
