@@ -89,6 +89,38 @@ SHA512: 848af4b27df121fd92d5585132c54f0ec816882fed27d901a408fbda5e291bedb8d242fb
 Homepage: https://aomedia.org/
 Description: Command-line tools using AOMedia library
 
+Package: aosp-libs
+Architecture: aarch64
+Version: 9.0.0-r76-5
+Maintainer: @termux
+Installed-Size: 38560
+Depends: resolv-conf
+Breaks: bionic-host
+Replaces: bionic-host
+Filename: pool/main/aosp-libs_9.0.0-r76-5_aarch64.deb
+Size: 9739372
+MD5sum: 8f689e323b2d1c404dc20253cfc57929
+SHA1: 2b22341d4b820f94e1ea795d9c0ba26a2f5bab2d
+SHA256: fe17df73d4a7c46d51390d47b0d824a4a22e92714c6ec7be48afb02342b9871b
+SHA512: 0cf9c1f76769b8b7a40a6259fb6c13648b0ac73f8bf7de9117b7d68ad912715b3b75278d53335426680a0ae5c21d13ca8ba2302c3ce3ed9c7b681537e5721bb1
+Homepage: https://source.android.com/
+Description: bionic libc, libicuuc, liblzma, zlib, and boringssl for package builder and termux-docker
+
+Package: aosp-utils
+Architecture: aarch64
+Version: 9.0.0-r76-5
+Maintainer: @termux
+Installed-Size: 1320
+Depends: aosp-libs (= 9.0.0-r76-5)
+Filename: pool/main/aosp-utils_9.0.0-r76-5_aarch64.deb
+Size: 336708
+MD5sum: 3276aeedf4c7b457fe9ba6c57db8985c
+SHA1: cfbde3e6e504e74b79cb0206872164b04423ce0a
+SHA256: 0354de922b84eff5eeba882e6b43289210c90cac6de53c565dfa2b1966ac534d
+SHA512: fd9d429b4170989739dd182d388ff647029238c5a2fab52ee86aba977e7fabd2e561336e9c5d1fbd5716a36dab66690a3283dbe70bd1ea18d3e7a9b063d5d235
+Homepage: https://source.android.com/
+Description: AOSP-based mksh, toybox, grep and iputils for termux-docker
+
 Package: apt-ftparchive
 Architecture: aarch64
 Version: 2.8.4
@@ -757,6 +789,36 @@ SHA512: 96f477b1ac181733df7194ae8bd530db47c0e8340a193e92773ce2d6a749b353631d08dc
 Homepage: https://www.gnu.org/software/diffutils/
 Description: Programs (cmp, diff, diff3 and sdiff) related to finding differences between files
 
+Package: djvulibre-static
+Architecture: aarch64
+Version: 3.5.30
+Maintainer: @termux
+Installed-Size: 3776
+Depends: djvulibre (= 3.5.30)
+Filename: pool/main/djvulibre-static_3.5.30_aarch64.deb
+Size: 585148
+MD5sum: c20b7de610afc6277914f9d4fc0af3bb
+SHA1: 0b81dc95af1a2298d8a12c90c9ffb61dc8591e2b
+SHA256: 5b9e9db0f229baaac30738007f261933023a0f28baef9343b8679e3bb34138f9
+SHA512: 4784eca79538601ab15b03cbf2bc88fd70116f5bdfac74d44b8e2d65fd287bc018f959c67d6939260fb6bf1fd3637135d792e7e2a9af1b5f89758e62523fff6d
+Homepage: https://djvu.sourceforge.net/
+Description: Static libraries for djvulibre
+
+Package: djvulibre
+Architecture: aarch64
+Version: 3.5.30
+Maintainer: @termux
+Installed-Size: 3592
+Depends: libc++, libjpeg-turbo, libtiff
+Filename: pool/main/djvulibre_3.5.30_aarch64.deb
+Size: 884024
+MD5sum: 748d835b053369e83dce781ec9b42277
+SHA1: 1c375bd2553e3522f3a433bf4196592ab56d89c9
+SHA256: c5c510f33242a142f53451175109e769197a50ecf8bac52e4853ed62e0017baf
+SHA512: 5dfb75dc3e583a456dcc490c34952ddc8311682d583d6ce3af3541a0382025686b8131d9f6517c00a9614a36338d2ac809e3b85316ca020efebb761a831cbf07
+Homepage: https://djvu.sourceforge.net/
+Description: Suite to create, manipulate and view DjVu ('déjà vu') documents
+
 Package: docbook-xml
 Architecture: all
 Version: 5.1-1
@@ -1262,6 +1324,21 @@ SHA512: 78ce32b17d0f17e59cbcc6babdec9f3e96186efd687c56d15d42d400377029016640e185
 Homepage: https://wiki.gnome.org/Projects/GdkPixbuf
 Description: Library for image loading and manipulation
 
+Package: ghostscript
+Architecture: aarch64
+Version: 10.08.0
+Maintainer: @termux
+Installed-Size: 41772
+Depends: fontconfig, freetype, jbig2dec, leptonica, libandroid-support, libc++, libiconv, libidn, libjpeg-turbo, libpng, libtiff, littlecms, openjpeg, zlib
+Filename: pool/main/ghostscript_10.08.0_aarch64.deb
+Size: 20425892
+MD5sum: ec13cb6cd5c9cd4f13e3de852e994f10
+SHA1: 13858aa3075ade858d22e8870a9832a698d4e16d
+SHA256: bf2f183a6521ecffbe97d4f676122c6efabb71f95bf466f0cc6f4688f06f3ada
+SHA512: b0b6af03d3de8195c310d94543edc3edffa4f5ed72ee3a53c7f8a2886368c4c034aeed27f95f18bf00aa4ebd4f0815ac1ab1974439f2de74f855ce940e026585
+Homepage: https://www.ghostscript.com/
+Description: Interpreter for the PostScript language and for PDF
+
 Package: giflib-static
 Architecture: aarch64
 Version: 6.1.3
@@ -1419,6 +1496,38 @@ SHA256: c205042ae4ee3a3e28d562ba6c4b3e228053d241de728fea8b4254a6a8308a03
 SHA512: a6bcf961033cb82cfc571c3c97eb871dff8742431595109bedef082c9386486b4a618ecd4f9eab0d8426e8d09c9f6cca88a7ab3def214b80a56e46aa6ea114ac
 Homepage: https://www.gnupg.org/
 Description: GNU privacy guard - signature verification tool
+
+Package: graphviz-static
+Architecture: aarch64
+Version: 16.1.2
+Maintainer: @termux
+Installed-Size: 4204
+Depends: graphviz (= 16.1.2)
+Filename: pool/main/graphviz-static_16.1.2_aarch64.deb
+Size: 766420
+MD5sum: 7e1b039429f3f2840d4893511dc54a10
+SHA1: d5896fbf1474568b9242d48c11401bd088098553
+SHA256: 08040d7ed50ec76e15561036998bee577d8ae2a25eb1c65164ecce86620098b0
+SHA512: 8f74362418164ff2a4f7ae99c8f195ae7b064e62fd0da137684df8ff01cae31dc3bacc0b4166e6d7601cd5a516f7ac43f3dffdfc0615bb2ffe1a11a786aec0ad
+Homepage: https://www.graphviz.org/
+Description: Static libraries for graphviz
+
+Package: graphviz
+Architecture: aarch64
+Version: 16.1.2
+Maintainer: @termux
+Installed-Size: 10716
+Depends: fontconfig, freetype, gdk-pixbuf, glib, harfbuzz, libandroid-glob, libc++, libcairo, libexpat, libgd, libgts, libltdl, librsvg, libwebp, pango, zlib
+Breaks: graphviz-dev
+Replaces: graphviz-dev
+Filename: pool/main/graphviz_16.1.2_aarch64.deb
+Size: 3039036
+MD5sum: a4b32719decca9f1de58876ea8d06964
+SHA1: 05061d6efa15e37909d222aae5e2ed24ad6f109c
+SHA256: 1b21647b72bfe143cf750dc81831887fd054681c5da0910d9770a4edab3c725c
+SHA512: ff7e86344f08e85d67f676156e3f1064454b109ad652986220ca818a22097cc3558ea11d6ebe380ac9ae5721f7983d5b97ae71b0bc9410bfa7af5f572c40c50c
+Homepage: https://www.graphviz.org/
+Description: Rich set of graph drawing tools
 
 Package: grep
 Architecture: aarch64
@@ -1747,6 +1856,21 @@ Description: Dynamic tiling Wayland compositor, as a library for the dev.omadroi
 
 Package: hyprland
 Architecture: aarch64
+Version: 0.57.2-8
+Maintainer: dev.omadroid
+Installed-Size: 81292
+Depends: abseil-cpp, aquamarine, glib, glslang, hyprcursor, hyprgraphics, hyprlang, hyprutils, hyprwire, libandroid-execinfo, libandroid-glob, libc++, libcairo, libcanberra, libdrm, libei, libinput, libmuparser, libpixman, libre2, libuuid, libwayland, libxcursor, libxkbcommon, littlecms, lua55, mesa, pango, spirv-tools
+Filename: pool/main/hyprland_0.57.2-8_aarch64.deb
+Size: 52229228
+MD5sum: 7308bd39fc08075d4556380472bdba3c
+SHA1: a7ba39f6fa3c86d6954e43ad5a40c93b9cb2edd1
+SHA256: 59d9371d132efd4756fa69756827186054f38fb8001b1a81eeee0ae15e5d4ceb
+SHA512: 72d4d63b220f2cbef556bf7390ceb0778fe0abee45d6686099614ad3bc9c909f2738d8e0f4343e17be8978694efe3684b2795e1d32370be05ca33d3e1628d8c8
+Homepage: https://hypr.land
+Description: Dynamic tiling Wayland compositor, as a library for the dev.omadroid app
+
+Package: hyprland
+Architecture: aarch64
 Version: 0.57.2
 Maintainer: dev.omadroid
 Installed-Size: 80544
@@ -1880,6 +2004,38 @@ SHA512: 7e7b3a2db64d7b37848c0f58dd1f7617bf97554daa41576a82d8d7ec23a009061db4dd13
 Homepage: http://site.icu-project.org/home
 Description: Development utilities for International Components for Unicode
 
+Package: imagemagick-static
+Architecture: aarch64
+Version: 7.1.2.36
+Maintainer: @termux
+Installed-Size: 9972
+Depends: imagemagick (= 7.1.2.36)
+Filename: pool/main/imagemagick-static_7.1.2.36_aarch64.deb
+Size: 1963724
+MD5sum: 157650b29b082c266f665c18c7020ad8
+SHA1: c385e2a91e5ff2206fbf1ec1602187593d861ab6
+SHA256: 5cde0c3565f84e83468fdfa6a0d2d87e6c746e67b9a284379a87e20fa01e44b7
+SHA512: f7d9edc1756fa962a13a669dcb3db16490b08752f076be68019e0248d73a5f864667179bcca87950dab2ae0dff088b650f9d8d694f9f7d617f05ac0b3752f599
+Homepage: https://www.imagemagick.org/
+Description: Static libraries for imagemagick
+
+Package: imagemagick
+Architecture: aarch64
+Version: 7.1.2.36
+Maintainer: @termux
+Installed-Size: 6988
+Depends: djvulibre, fftw, fontconfig, freetype, gdk-pixbuf, ghostscript, glib, graphviz, harfbuzz, imath, jbig2dec, libandroid-support, libbz2, libc++, libcairo, libheif, libjpeg-turbo, libjxl, liblqr, libltdl, liblzma, libpng, libraqm, libraw, librsvg, libtiff, libwebp, libx11, libxext, libxml2, libzip, littlecms, openexr, openjpeg, pango, zlib
+Breaks: imagemagick-dev, imagemagick-x
+Replaces: imagemagick-dev, imagemagick-x
+Filename: pool/main/imagemagick_7.1.2.36_aarch64.deb
+Size: 1859364
+MD5sum: 1bc8a8d34dfccf727d59f149799bbf9c
+SHA1: f1ecf6e8b7cc9ab722889a0353e774ca79a3b1c6
+SHA256: 1bb56cbea81ccfd75088beb7524e402ca2bfda5118e1763d428bd086939be9ec
+SHA512: ec27815975572aff753ea57ffdb6e15bb5d607828e1cbf201b98cf90edd5cfe3c8cd7f91ee49dd2e926ca79bf981fece1bf977c83f5e33cd94c5efe9e189f71f
+Homepage: https://www.imagemagick.org/
+Description: Suite to create, edit, compose, or convert images in a variety of formats
+
 Package: imath
 Architecture: aarch64
 Version: 3.2.3
@@ -1913,6 +2069,35 @@ SHA512: 85962b2278cd896e59b6acfe98ea9fa3720348454c528c1862131f926937bf3ca0eb5a46
 Homepage: https://www.gnu.org/software/inetutils/
 Description: Collection of common network programs
 
+Package: inotify-tools-static
+Architecture: aarch64
+Version: 4.26.291
+Maintainer: @termux
+Installed-Size: 24760
+Depends: inotify-tools (= 4.26.291)
+Filename: pool/main/inotify-tools-static_4.26.291_aarch64.deb
+Size: 4299892
+MD5sum: 20ff574bd40320bab9ce72d1b9ab68e7
+SHA1: 427d059eb0df3d523c5c1accf3e11560821c61ca
+SHA256: 3b2e7e551d07759d97e81f2f9a895cbcc2f5f0cb89797f779cb459a6d15c5426
+SHA512: 8f0016787bc0a8ba9e16981aa752fc7f1ebac324ce89117f71293f3acfa11b00155d1804466eafe6c695e3fd309bfa2bf573bea8612aa08cd591f5870d84cf90
+Homepage: https://github.com/rvoicilas/inotify-tools/wiki
+Description: Static libraries for inotify-tools
+
+Package: inotify-tools
+Architecture: aarch64
+Version: 4.26.291
+Maintainer: @termux
+Installed-Size: 1272
+Filename: pool/main/inotify-tools_4.26.291_aarch64.deb
+Size: 292164
+MD5sum: 53af30d335b8e37d8ccc136e3dc5b2f6
+SHA1: 53b490840a80f89dcf41ba503862eed72de39d90
+SHA256: da620338c0c9dae38fb62354298c26d2b10c605a9c33eec9dfc4b4246ea7d5ed
+SHA512: 15aef93c9ea3108c2fccb9e1adbd2b81f3702745465c7d8897e5140908127099ba1fe5941f13a82d0ec6050a9ac2d9bc1c7cdc866780075bb3bab646a96bec47
+Homepage: https://github.com/rvoicilas/inotify-tools/wiki
+Description: Programs providing a simple interface to inotify
+
 Package: intltool
 Architecture: all
 Version: 0.51.0-4
@@ -1927,6 +2112,70 @@ SHA256: 1dd9a1fcb19ebd27d52aa311acadafd478b0511bc4a93aa59532732ef6f67a9a
 SHA512: de24fb838d43b5d322ce52eaf7d6874f3430a820723a8143cd08621e62da9809405ed6e40373daab15fb54eb7e14cfbcd9c65f53c06cf6f5315a89c4bbf22e13
 Homepage: https://launchpad.net/intltool
 Description: The internationalization tool collection
+
+Package: jbig2dec-static
+Architecture: aarch64
+Version: 0.20-2
+Maintainer: @termux
+Installed-Size: 212
+Depends: jbig2dec (= 0.20-2)
+Filename: pool/main/jbig2dec-static_0.20-2_aarch64.deb
+Size: 44400
+MD5sum: 48cbc5acd675dbda31fc278f0b84c5e7
+SHA1: 638505873c0d34b89da991f08916af99435b6b7c
+SHA256: 5109186059fb77cf927877da2417c8870bfa0ea25e6757f4bfea4623538ca2ab
+SHA512: 26840fd3bcb5957c10a3f891e45560004f4775ac1395e236f7f0904c819bd70ed3cb52eaf767a5b5da3f6f03466f733ef2cd1746cf28b04d3b421eaa22d32c27
+Homepage: https://jbig2dec.com/
+Description: Static libraries for jbig2dec
+
+Package: jbig2dec
+Architecture: aarch64
+Version: 0.20-2
+Maintainer: @termux
+Installed-Size: 196
+Depends: libpng
+Breaks: jbig2dec-dev
+Replaces: jbig2dec-dev
+Filename: pool/main/jbig2dec_0.20-2_aarch64.deb
+Size: 49108
+MD5sum: 3887ef2884be13a16b5daea50ab5fd9a
+SHA1: 8b652e9f96c70d8b28b28d49bb42c7b04afdd0a5
+SHA256: e7d811304d5a5a4d410658d3e67dff2c22eccb3a06268b68d205a62c8897d985
+SHA512: a9fbf19d344359e6d05b48be94b3a117121e1f78b17ad63b86a5e68acd28fc87a9522f32605ad67348f9a1bf890a435f0fc2ba3fb125b9691aa6fb717ae07ee5
+Homepage: https://jbig2dec.com/
+Description: Decoder implementation of the JBIG2 image compression format
+
+Package: jq-static
+Architecture: aarch64
+Version: 1.8.2
+Maintainer: @termux
+Installed-Size: 628
+Depends: jq (= 1.8.2)
+Filename: pool/main/jq-static_1.8.2_aarch64.deb
+Size: 141880
+MD5sum: 68efe438de5464bbb99bd12c20083266
+SHA1: e08353df0ee81aeb364ed71caba2774e8789ddfb
+SHA256: fd9fe54741bb114a61d63107622c9fd3499a2ea8c7d2f363763795ad6b894dae
+SHA512: f00c58ad8af2f30727c00fb6be6f10c48746228ae01c33d49bd86ea7968709cea5a58f6537b71e4e0f7977923de1c41c410090c2687e936ad7a4396a36e98865
+Homepage: https://jqlang.org/
+Description: Static libraries for jq
+
+Package: jq
+Architecture: aarch64
+Version: 1.8.2
+Maintainer: @termux
+Installed-Size: 524
+Depends: oniguruma
+Breaks: jq-dev
+Replaces: jq-dev
+Filename: pool/main/jq_1.8.2_aarch64.deb
+Size: 184704
+MD5sum: 81f7b49d6446ab1b90ab7e7481d95348
+SHA1: 73353d2d8f8c105dffe4876b04f6fc3c3ecaa6fb
+SHA256: 30a440cc928ebd1535b5b5b6b8fa496a82a1bf416b1125143ca52362582a1209
+SHA512: 68680f9d4dc4b1fb4d309b5edf3a72aff7c6e4519f92afd7819630a19f8da5025a1fb5cb654cf79987a766dcdfefdb6d47b2381d6750117a526dbff59e9f3513
+Homepage: https://jqlang.org/
+Description: Command-line JSON processor
 
 Package: krb5
 Architecture: aarch64
@@ -1990,6 +2239,38 @@ SHA256: 4ce4d92929a62883e81562309f1c54442a4ec377286d68aac8a39f785135cd43
 SHA512: 32c386b3784b77a589bbd0da32ea4c4764c0e65d5f3cf99a05ba863521157b54be2d170aa0e8b7429438e9c0ba210c224ce320cee11f98b68bc1514fd9a91626
 Homepage: https://github.com/termux/termux-packages
 Description: Fake ldd command
+
+Package: leptonica-static
+Architecture: aarch64
+Version: 1.87.0
+Maintainer: @termux
+Installed-Size: 4540
+Depends: leptonica (= 1.87.0)
+Filename: pool/main/leptonica-static_1.87.0_aarch64.deb
+Size: 996516
+MD5sum: 72421a63e21399089f127d900f05ff71
+SHA1: 940d725f7c88aa228f6b31995c448c870fdd90e5
+SHA256: 0053ddc48883638581973f21432ed3b295a2d9f0aedced64d762111a0736ad84
+SHA512: f8fd450507986dc2129e5cb8b14c14f2504029ef24aa564886b82a058ab4673aa0e1e11df4f68c2b609726bac57a07c21b699c3af04a447edf1113e5a644c903
+Homepage: http://www.leptonica.com/
+Description: Static libraries for leptonica
+
+Package: leptonica
+Architecture: aarch64
+Version: 1.87.0
+Maintainer: @termux
+Installed-Size: 3100
+Depends: giflib, libjpeg-turbo, libpng, libtiff, libwebp, openjpeg, zlib
+Breaks: leptonica-dev
+Replaces: leptonica-dev
+Filename: pool/main/leptonica_1.87.0_aarch64.deb
+Size: 939536
+MD5sum: 2a922208b5be3fc7df5a87f8e5a9f7b5
+SHA1: 39c9c70d26c670a074ce3cac414ddfc8bb50d442
+SHA256: be4b87eb0c177c54c2ea7403e74455e7b76bff29cdd38c573997617e79c07a5b
+SHA512: deb17fd55e84df2ddea29857ad789a2ea2714714fdae4e5122760150cf2ca32cad481e5e91a9e57c4d88ddc3139f18cd5acddc9c25e95f48172c3c71712b6cfc
+Homepage: http://www.leptonica.com/
+Description: Library for image processing and image analysis
 
 Package: less
 Architecture: aarch64
@@ -2373,6 +2654,21 @@ SHA512: 442470c5a1a6f40f957c16f60a6c5221300e8b4497e8a6a7648642c13b9e0c99a54dff97
 Homepage: https://www.gnupg.org/related_software/libassuan/
 Description: Library implementing the Assuan IPC protocol used between most newer GnuPG components
 
+Package: libavif
+Architecture: aarch64
+Version: 1.4.2
+Maintainer: @termux
+Installed-Size: 1516
+Depends: libaom, libc++, libdav1d, libjpeg-turbo, libpng, libwebp, librav1e, svt-av1
+Filename: pool/main/libavif_1.4.2_aarch64.deb
+Size: 388020
+MD5sum: 86974d029c080b107aa35a54fbea1b45
+SHA1: 2736ae7be46df8e16e9aaeedff45a74271855b55
+SHA256: 027b9c9ebe03395c8770f54d1c353b7cdf6d31d4d1ff63693f0043062e6581cf
+SHA512: 17555bf174f95730bc9962062bde37ed171acb2fa18862cfecc8f5e33a71eb3589cafba65fa70efb0fb97f85f180ac9236cf4401fa2e88818714c0c85a7a3cf7
+Homepage: https://github.com/AOMediaCodec/libavif
+Description: Library for encoding and decoding .avif files
+
 Package: libblkid
 Architecture: aarch64
 Version: 2.42.4
@@ -2730,6 +3026,21 @@ SHA512: 95af24bde335da331de00118ef05d2345501a8f54f243b0a1439f3f2eb5f62186f0e5e1f
 Homepage: https://www.oracle.com/database/berkeley-db
 Description: The Berkeley DB embedded database system (library)
 
+Package: libde265
+Architecture: aarch64
+Version: 1.1.3
+Maintainer: @termux
+Installed-Size: 628
+Depends: libc++
+Filename: pool/main/libde265_1.1.3_aarch64.deb
+Size: 198560
+MD5sum: 7cad8116ee724240e44c2dff4d8010b8
+SHA1: ebaa10e159568c884a3534a0aafa013b1547454a
+SHA256: 3fbc234a7148ad0e32e9b898d473902d9f245cf7964b3f74d47e1cfce0995de8
+SHA512: 5369340cc5132833a0c037aa1051569d835efc96a556c727113cee74f85f8f1293a82f4e0a86166de7787884084672e753c2f2ed58f1e7926d07fab16b00985e
+Homepage: https://github.com/strukturag/libde265
+Description: H.265/HEVC video stream decoder library
+
 Package: libdisplay-info
 Architecture: aarch64
 Version: 0.4.0
@@ -3079,6 +3390,38 @@ SHA512: dae2bc45cd0bb7ecb879b52dcdfe53b8a09286a3ec444328fae471cc1aea882c27780846
 Homepage: https://www.gnu.org/software/libgcrypt/
 Description: General purpose cryptographic library based on the code from GnuPG
 
+Package: libgd-static
+Architecture: aarch64
+Version: 1:2.3.3-7
+Maintainer: @termux
+Installed-Size: 544
+Depends: libgd (= 1:2.3.3-7)
+Filename: pool/main/libgd-static_1.2.3.3-7_aarch64.deb
+Size: 102536
+MD5sum: f27ab34fcea8941f782704eefdb711fe
+SHA1: acb8a5ca8a28f512b8b74edc06929d1ad748a3ab
+SHA256: 866762a9918e16e012843ac3e1c62f3b30612c2bc87e93f76eb7cf0465e8c424
+SHA512: a2f64e1d858d1fe3b2632a320a2ebc955bace545fb7880685bdb545204d16a796493f7b9e50503f9b89a8fff5d961856cfc8f6e6dc53d99861596f7c495f3665
+Homepage: https://libgd.github.io/
+Description: Static libraries for libgd
+
+Package: libgd
+Architecture: aarch64
+Version: 1:2.3.3-7
+Maintainer: @termux
+Installed-Size: 676
+Depends: fontconfig, freetype, libavif, libheif, libiconv, libjpeg-turbo, libpng, libtiff, libwebp, zlib
+Breaks: libgd-dev
+Replaces: libgd-dev
+Filename: pool/main/libgd_1.2.3.3-7_aarch64.deb
+Size: 126056
+MD5sum: 71f57d8f79f8ed1aa7b226f0cd1fb655
+SHA1: ab035c354b1a16bb49a4f429d3dca934c780fcee
+SHA256: 111141bc7093a4d2245bb41cc13787c6acabdc73353a355a523aca36bdcdbdd4
+SHA512: 841bd20cd28efb9782e3e57e38999f91a36b22fbcd1859792249441f2e146ee86dccff984310213066e7bed05dce3e6c0eedb3f62ab6b25ebf5cae1c2820b716
+Homepage: https://libgd.github.io/
+Description: GD is an open source code library for the dynamic creation of images by programmers
+
 Package: libglvnd-dev
 Architecture: all
 Version: 1.7.0-1
@@ -3226,6 +3569,66 @@ SHA512: 84163aeaa3f3d6dbfd881a214052474586aef3af850a1ebb2f3ce7c953e6d58f3b55716f
 Homepage: https://github.com/silnrsi/graphite
 Description: Font system for multiple languages
 
+Package: libgts-static
+Architecture: aarch64
+Version: 0.7.6-3
+Maintainer: @termux
+Installed-Size: 640
+Depends: libgts (= 0.7.6-3)
+Filename: pool/main/libgts-static_0.7.6-3_aarch64.deb
+Size: 132184
+MD5sum: b15219bd495efb0c97dee1e797d55c07
+SHA1: 261e2a53f2ff5f4a2afa7f6024f54df1e97a8a40
+SHA256: caaaef5937bde38305acb5ada4cc2e7fc31afc30e7fb75f79e9cbb8e8c209fa7
+SHA512: b201744a2fd2044088ce3401cc4330c1a78627447de7130642b5f0655447550ad9d9e17cae9c548212cfa5d5cc1fe505aa824c006d11bc065e9cec9f38b020f4
+Homepage: https://gts.sourceforge.net/
+Description: Static libraries for libgts
+
+Package: libgts
+Architecture: aarch64
+Version: 0.7.6-3
+Maintainer: @termux
+Installed-Size: 588
+Depends: glib
+Filename: pool/main/libgts_0.7.6-3_aarch64.deb
+Size: 146300
+MD5sum: 5daeb9740ce2325467ec443f5a3f4a47
+SHA1: 1669992443a533aafd3d8136636068327e181cae
+SHA256: 43cd45cfa668ca08254a2219dd4aa837f5d2c444a169083273897c01242d3da8
+SHA512: fde6d3d48dd8237505d1c86f42a0f5f41745d9854631e48f23c49a13b010ce801932613e5dd8c062c273ad13fa61cde6c82022ccb8960c6c29b91004ac321843
+Homepage: https://gts.sourceforge.net/
+Description: Provides useful functions to deal with 3D surfaces meshed with interconnected triangles
+
+Package: libheif-progs
+Architecture: aarch64
+Version: 1.23.7
+Maintainer: @termux
+Installed-Size: 632
+Depends: libjpeg-turbo, libpng, libheif (= 1.23.7)
+Filename: pool/main/libheif-progs_1.23.7_aarch64.deb
+Size: 155784
+MD5sum: a8d1e0445e8a49296596ef5fe59af01e
+SHA1: 63b727f31361c9247ce76926cbaf156597e11e9e
+SHA256: eee9b969a43de512ce44c34d800e65ceb0233916ee314448e7033dba62ea45a5
+SHA512: 27e84c7749bc9a25a1aef6d97757ce6278277340eaaa991ed38e65a9c3196d7f12b348e44fb5b0793dc6e1004b18fa27a26c268f301f8c60d001f9a86b98d1c0
+Homepage: https://github.com/strukturag/libheif
+Description: Programs for manipulating HEIF (HEIC/AVIF) image files
+
+Package: libheif
+Architecture: aarch64
+Version: 1.23.7
+Maintainer: @termux
+Installed-Size: 2472
+Depends: gdk-pixbuf, glib, libaom, libc++, libdav1d, libde265, librav1e, libx264, libx265
+Filename: pool/main/libheif_1.23.7_aarch64.deb
+Size: 608172
+MD5sum: 9e0bae9c6862079c2a2d00cfd27d33c1
+SHA1: 1fb944e4479f45fa5da6c76c09c2faf48d2a1468
+SHA256: 3a2963b240cf59a4202b420111e67fd060165ba3ca7b5a9cdcc61181ca8109b6
+SHA512: aadd336819344341230e062764522d80aaf0b2044d25bec1fd3ad2992506035327be793d5aee2ad8b5e5e7a28d986df568eef6878d17e73649e9037b15226301
+Homepage: https://github.com/strukturag/libheif
+Description: HEIF (HEIC/AVIF) image encoding and decoding library
+
 Package: libice
 Architecture: aarch64
 Version: 1.1.2-1
@@ -3303,6 +3706,21 @@ SHA512: 9f1b5c75d20e2a2eb47c23a9b39da12e6530bd8b592db91f41d4cac1530c296652b5ba99
 Homepage: http://site.icu-project.org/home
 Description: International Components for Unicode library
 
+Package: libidn-static
+Architecture: aarch64
+Version: 1.44
+Maintainer: @termux
+Installed-Size: 276
+Depends: libidn (= 1.44)
+Filename: pool/main/libidn-static_1.44_aarch64.deb
+Size: 42440
+MD5sum: 31fd1e68f4aaa729be1a8b4347006ad3
+SHA1: a021dffb779da041cd56e4d799e336efb1d1e836
+SHA256: 8e21a82ecd614955a6cefd62ad660a0cfa585958e67fe64c87c33b16f99cd0ec
+SHA512: 9b88d69d13fee200969ef47b99738459ebb28dbef71819b2254c1445f6f3df813f3d77f3a9c648b828a87889315f2d26f40fa556e8f08e5931d1afa1e1bd949d
+Homepage: https://www.gnu.org/software/libidn/
+Description: Static libraries for libidn
+
 Package: libidn2-static
 Architecture: aarch64
 Version: 2.3.8-1
@@ -3334,6 +3752,23 @@ SHA256: f5baa50804de682b5e2821d6e7065508b4cbeb5cb5c14bde0c05989b93b74bb5
 SHA512: cb01a4bc505bc69372541e90b624228eaf38144b695f31b58ad218f58d2eb7079ddc637cb6769e4df1f3bc010065a24de3176db463b91fa3f59ea474e41b7b0f
 Homepage: https://www.gnu.org/software/libidn/#libidn2
 Description: Free software implementation of IDNA2008, Punycode and TR46
+
+Package: libidn
+Architecture: aarch64
+Version: 1.44
+Maintainer: @termux
+Installed-Size: 720
+Depends: libiconv
+Breaks: libidn-dev
+Replaces: libidn-dev
+Filename: pool/main/libidn_1.44_aarch64.deb
+Size: 171724
+MD5sum: d197a6dd1092f0a9f504b4f76d90bc72
+SHA1: f2901b366e4ae4dc49f0585ee1641729a00e0e55
+SHA256: f9f0377f0b8fb0adab17df67bd9de5ac0a7475c2f3c464af03e940b7f3dd912a
+SHA512: 0d4d2bb32a009a06af03b63529e7887663a13b55e0e4d4b609a883c5b5506271038c6b0d566d600b7995e8e4e7494b2942d3c1b4b79d6f83dc0455f5dccf2af2
+Homepage: https://www.gnu.org/software/libidn/
+Description: GNU Libidn library, implementation of IETF IDN specifications
 
 Package: libinput
 Architecture: aarch64
@@ -3523,6 +3958,36 @@ SHA256: 058e40b76cdfb61e53474caabae56560643d228c76d0cd90ba28a668a45c36f5
 SHA512: 5e3611dba392bb8565ee26c062421c2a6f370bd8dd58371b37f2e983e4683a0c0a04f8092258a107cd28a4676e970c2e2c853398b83c271689042fe3a0753ccd
 Homepage: https://clang.llvm.org/
 Description: Modular compiler and toolchain technologies library
+
+Package: liblqr-static
+Architecture: aarch64
+Version: 0.4.3-1
+Maintainer: @termux
+Installed-Size: 116
+Depends: liblqr (= 0.4.3-1)
+Filename: pool/main/liblqr-static_0.4.3-1_aarch64.deb
+Size: 21680
+MD5sum: ad23eb6185b645cd28628238e620feaa
+SHA1: 158ff0b01a5ec543e022b596d380424b6d5474df
+SHA256: 8bf1232a693adda891dbb310ed1892d1db7c5cfea054a5e289744770b48a0046
+SHA512: 4674b5fcd64d996e5519f59413d2e8fc2e8ef492feda518512be6ecf7cba78ff317a9cb745573ba561fbfe739b1e86af4e967f2dc929510feefc6bb21d0d4886
+Homepage: https://github.com/carlobaldassi/liblqr
+Description: Static libraries for liblqr
+
+Package: liblqr
+Architecture: aarch64
+Version: 0.4.3-1
+Maintainer: @termux
+Installed-Size: 172
+Depends: glib
+Filename: pool/main/liblqr_0.4.3-1_aarch64.deb
+Size: 23692
+MD5sum: 3ea6b4b8a41dc020a3e85fc1a7bd38ef
+SHA1: 6dde55d4f7850026b1d3e3ac66b21a6207c5320b
+SHA256: d98164256029792d17d235fbd552584dae3367f303706adbce8de0ffd859515d
+SHA512: c72474c4e131d009ce1fbbff2a152a824af6bfd44e1829bb231689acb57d031adda9e573ef3ef3cb363d4aab3e95b5bdbaa510745bd44279b772c51b2abbd125
+Homepage: https://github.com/carlobaldassi/liblqr
+Description: Provides a C/C++ API for performing non-uniform resizing of images by the seam-carving technique
 
 Package: libltdl
 Architecture: aarch64
@@ -4205,6 +4670,21 @@ SHA512: e84f7d712cfd05d0a51361c9e1a4c742c799aff6f842b6420de816a541249a402842587b
 Homepage: https://pugixml.org/
 Description: Light-weight, simple and fast XML parser for C++ with XPath support
 
+Package: libraqm
+Architecture: aarch64
+Version: 0.11.0
+Maintainer: @termux
+Installed-Size: 104
+Depends: freetype, harfbuzz, fribidi
+Filename: pool/main/libraqm_0.11.0_aarch64.deb
+Size: 15012
+MD5sum: b1084a700e8ee93300b6b0580f8c476e
+SHA1: a11cb9e22b6ca9ce3d28c40fbef47788f6809cea
+SHA256: 9f5c2002a902df2f0f4867caff167fc92a3ccf7a40435a4d520bb7e182491093
+SHA512: d57ae7dbf1ac48b4c6d9da87a9ce8c73fcb12d87f75ffc5efa285852b87a928a63c12263a199e15fb791c8f88bed3b8bc8a8ca881307d0f3bbeaac0e52c980af
+Homepage: https://github.com/HOST-Oman/libraqm
+Description: Raqm is a small library that encapsulates the logic for complex text layout and provides a convenient API
+
 Package: librav1e-static
 Architecture: aarch64
 Version: 0.8.1
@@ -4233,6 +4713,36 @@ SHA256: 4a3d0ac6cdcb95f868973e8f3f9d9cd397984da7e4621fdf5cac60f7dbba7755
 SHA512: f468dfb4e6572531e6dba5a9d9cba2eeb2594e99a6f8e73cb4ad304df4e55cefc5925990ae9a94dcbc1b8f23e2468e95e511f2d56b28efc915e66bf4ee140014
 Homepage: https://github.com/xiph/rav1e/
 Description: An AV1 encoder library focused on speed and safety
+
+Package: libraw-static
+Architecture: aarch64
+Version: 0.22.3
+Maintainer: @termux
+Installed-Size: 3636
+Depends: libraw (= 0.22.3)
+Filename: pool/main/libraw-static_0.22.3_aarch64.deb
+Size: 358036
+MD5sum: e17648aa78a85ed81dba0cf88673e8cb
+SHA1: 32db8910fdcb0c315ad6d57abefd161f8b421e8e
+SHA256: 2cd89edfbf674c93b3f1383921dfc4cae2cd88032bc2178f32aa8aebd89984a6
+SHA512: 1d6f60015ee65638ffcb7382874872cebe5559eae25d46cdc3ea53b145dacf43c65982a46ab6cdbf01cf898572bcd7ed5448f31cadfce89a4c481816976a2188
+Homepage: https://www.libraw.org/
+Description: Static libraries for libraw
+
+Package: libraw
+Architecture: aarch64
+Version: 0.22.3
+Maintainer: @termux
+Installed-Size: 2880
+Depends: libc++, libjasper, libjpeg-turbo, littlecms, zlib
+Filename: pool/main/libraw_0.22.3_aarch64.deb
+Size: 422412
+MD5sum: b08c5c82d4b8686a7e3f2713cc7ee71e
+SHA1: a4f67f3f4018e1b9bc6efce8603831dd29c3fae0
+SHA256: 1fcb7951cbbec0f2145c5acfa277cc76777cfec845c9f2e164b26da8edc33d7c
+SHA512: 834af82cd75b99737c7e3b985c003cf3c18d754d10813998f608719eb05109d3ca8b42ba66b605172507b61e26263e0429f46ffa341d053d8b1c69f14b933af3
+Homepage: https://www.libraw.org/
+Description: Library for reading RAW files from digital cameras
 
 Package: libre2
 Architecture: aarch64
@@ -6393,6 +6903,35 @@ SHA512: 17dbbb613668fe4aa1118aa473d5f5f956c591c8e8a8f4e54bedc954f83ba5d094e482c1
 Homepage: https://github.com/Vladymu55/omadroid-packages
 Description: EGL vendor for glvnd: OpenGL ES on Wayland through Android's own GPU driver (omadroid)
 
+Package: oniguruma-static
+Architecture: aarch64
+Version: 6.9.10-1
+Maintainer: @termux
+Installed-Size: 820
+Depends: oniguruma (= 6.9.10-1)
+Filename: pool/main/oniguruma-static_6.9.10-1_aarch64.deb
+Size: 143672
+MD5sum: f9d8442ba1a2af5159a8ae8739c1340c
+SHA1: 3090ee9d25884cdaf6d37836127eb94f86c29645
+SHA256: b6c02bf4efb7f2d9ece94af43586bba6446cedac16d88b782a661a1204fdb96c
+SHA512: 75b5cfbee11185b72afbbcc4d7390ee9e213a8d3709799a40e8c275aaf714507bb3fd2672bbc82a1e40ffbe52fd11fde9f90031e5209de553230629c410cf2bf
+Homepage: https://github.com/kkos/oniguruma
+Description: Static libraries for oniguruma
+
+Package: oniguruma
+Architecture: aarch64
+Version: 6.9.10-1
+Maintainer: @termux
+Installed-Size: 692
+Filename: pool/main/oniguruma_6.9.10-1_aarch64.deb
+Size: 136680
+MD5sum: a98a96e192634177a1b8956a1efa2d25
+SHA1: 86e01cae2d13d6a059173fd1cea0e49de85fb4be
+SHA256: 7df6770c9c366f9013b3a07d1d0da30745be24efc14b8a4a4b21c70687703b2c
+SHA512: 695cb65dcb0de9ed5b00660652cbb7d6c9ecb82f42120ed4ed5879e8e317927be0cba95930a187b6828202d25e221838988b47c489638121e9bc257b52c238ed
+Homepage: https://github.com/kkos/oniguruma
+Description: Regular expressions library
+
 Package: opencl-headers
 Architecture: all
 Version: 2026.05.29
@@ -6438,6 +6977,37 @@ SHA256: 54451208ad14f2d6d21d4fccc9829fdbc63b2260e610cda82262149d35994e88
 SHA512: abb0a0d841c2656f161a3c137d8cf04b844179fc262bd04aa2f325d441bbef8353914eb90073084f4b513186fe8cc206ff261a7f981c6233e68115bfed1eebcb
 Homepage: https://github.com/termux/termux-packages
 Description: A metapackage for OpenGL implementation
+
+Package: openjpeg-tools
+Architecture: aarch64
+Version: 2.5.4
+Maintainer: @termux
+Installed-Size: 276
+Depends: libtiff, littlecms, libpng, openjpeg (= 2.5.4)
+Filename: pool/main/openjpeg-tools_2.5.4_aarch64.deb
+Size: 69864
+MD5sum: cad3841dd30d46797fb678527e95ad48
+SHA1: d74225bcc39ccf6335be5d7f6dbe500311e5de15
+SHA256: 470e010bf2a93ea4f1581498f638f7b401bae0e92a2f6f868f2a570f9893f8aa
+SHA512: a8477b3d61d2d1c752c826ad1ab86e2cf019836e7a0b21e3bff5d2152d248b911ac1c26cb9ac4d20b515d5190854426f5347ff040e25f9fa4ba1eed2e02d2e44
+Homepage: https://www.openjpeg.org/
+Description: Command-line tools using the JPEG 2000 library
+
+Package: openjpeg
+Architecture: aarch64
+Version: 2.5.4
+Maintainer: @termux
+Installed-Size: 516
+Breaks: openjpeg-dev
+Replaces: openjpeg-dev
+Filename: pool/main/openjpeg_2.5.4_aarch64.deb
+Size: 150660
+MD5sum: b8cd8e12511eddf8aa93703c1b9a9f84
+SHA1: 0809a6dd7f54dcb64749399adfc114615aeff653
+SHA256: c11a09165b8249427ddad9ef011fc5e246dfe2f6d58031c48b22468da4c49fd0
+SHA512: 48716b1161ca883ae87298f946bb29fcf72543ada55c17bda82a704f12ed80766b32c22caf16ffd27627a7b73784bc1952ed15b1350aacfffb8f799f0a79aa5e
+Homepage: https://www.openjpeg.org/
+Description: JPEG 2000 image compression library
 
 Package: openmpt123
 Architecture: aarch64
@@ -7746,6 +8316,26 @@ MD5sum: b4f7336ffa67a9e5ed6251389c173050
 SHA1: 85d6a9d609f0393ffb9fe3aed78df57b90689aed
 SHA256: 9c2169537e3490772140cb4e1735d01c79573db7a7a9d88ff706e0ea234db46b
 SHA512: c5f19df47b424121b1b5e9531032c381b5ae533fc1f95651420d4c7e2dde5985e9c2d7669338743dc23a2c20fb23d9bcec9770b094f63ffda7b751584b0ed7fd
+Homepage: https://termux.dev/
+Description: Basic system tools for Termux
+
+Package: termux-tools
+Architecture: aarch64
+Version: 1.46.0+really1.45.0-2
+Essential: yes
+Maintainer: @termux
+Installed-Size: 552
+Depends: bzip2, coreutils, curl, dash, diffutils, findutils, gawk, grep, gzip, less, procps, psmisc, sed, tar, termux-am (>= 0.8.0), termux-am-socket (>= 1.5.0), termux-core, termux-exec, util-linux, xz-utils, dialog
+Recommends: ed, dos2unix, inetutils, net-tools, patch, unzip
+Suggests: termux-api
+Conflicts: procps (<< 3.3.15-2)
+Breaks: termux-keyring (<< 1.9)
+Filename: pool/main/termux-tools_1.46.0+really1.45.0-2_aarch64.deb
+Size: 33576
+MD5sum: 52a3593ba1b4a939121b9b0281f0250c
+SHA1: 249340c98959a68c64c1e3ecc379c59fe011d8d5
+SHA256: 662e1a0305676361dc2c4b763ec741448c9d8bebb764304c48fad421f5103986
+SHA512: ed34bfc82609e867cb95192488f5b7b9a01ebfda8c4cafd7c59769d91faae69faa770ee907ba97cf7bd22cc22f257a4a4c4b8dad7b07e351d14d1be9c04e8b5f
 Homepage: https://termux.dev/
 Description: Basic system tools for Termux
 
