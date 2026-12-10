@@ -8038,6 +8038,21 @@ SHA512: 96c5b850c37ab54de8b793c38c7992151a5d945ccfe4da71f8a3b43c59251758cef6918b
 Homepage: https://github.com/termux/termux-packages
 Description: A metapackage that provides vulkan loader library
 
+Package: which
+Architecture: aarch64
+Version: 2.26
+Maintainer: @termux
+Installed-Size: 92
+Conflicts: debianutils (<< 5.7-1)
+Filename: pool/main/which_2.26_aarch64.deb
+Size: 12756
+MD5sum: 428291a4754294875e289410ee182385
+SHA1: 035d287083f46da40257982ea805727018052581
+SHA256: 9050c9e24af5ba4959a85a1c6ff9761fa66794951303ad05a0a0566708160848
+SHA512: b9df32437303a1430180338fc4264c0d7edcc0045d684919a73c34f7d51f5b7d0ee479c761a352ed5bd70995c3d43e1e1fb102c5570f3e027b5c17d58ec4dbca
+Homepage: https://savannah.gnu.org/projects/which/
+Description: Shows the full path of (shell) commands
+
 Package: wvkbd
 Architecture: aarch64
 Version: 0.21
@@ -8279,6 +8294,21 @@ SHA512: 9e1a11a3b4de6e7b1a91bd9e9d0de5706ed9fb157d5c619c1152dad6d817e46e972b7f34
 Homepage: https://xcb.freedesktop.org/
 Description: Utility libraries for XC Binding
 
+Package: xdg-utils
+Architecture: all
+Version: 1.2.1-2
+Maintainer: @termux
+Installed-Size: 360
+Depends: desktop-file-utils, file, make, perl, shared-mime-info, which, xorg-xprop
+Filename: pool/main/xdg-utils_1.2.1-2_all.deb
+Size: 54256
+MD5sum: db1ca6e67ac680d84d52d0153cf0aaa3
+SHA1: 464171d503f6c98c71dc1ce99eb433020ac71540
+SHA256: dafef15d2ed9fbb0e7ed7dac90bec92c76bcd8da12df79242eddb3ff41abc914
+SHA512: d2e4b15f7bdda1b87c0b25c1f85ab49488c10e3a593381ad766bd6fe48e857a61036b5e56df4da8542be318c79b32adae1db63983e9d93c8d07c49eccf15ea40
+Homepage: https://www.freedesktop.org/wiki/Software/xdg-utils/
+Description: A set of simple scripts that provide basic desktop integration functions for any Free Desktop
+
 Package: xkeyboard-config
 Architecture: all
 Version: 2.49
@@ -8306,6 +8336,21 @@ SHA256: e0d795f4cd3c50b2a52adea342bafb83ec42d4ccf9ad4e816e6059275060df27
 SHA512: 73fcbbc04634094e6444a8f07ace5341ddb568e06344655f61bd199d2587fb88a6f79a2e089e2d0b617f9ed61d22a193b7694dceb8f62fc8a375b9cf2b2496de
 Homepage: https://xorg.freedesktop.org/
 Description: X.Org Autotools macros
+
+Package: xorg-xprop
+Architecture: aarch64
+Version: 1.2.8
+Maintainer: @termux
+Installed-Size: 108
+Depends: libx11
+Filename: pool/main/xorg-xprop_1.2.8_aarch64.deb
+Size: 21644
+MD5sum: 14181cd765a1dfc2e88de2f80ced8a55
+SHA1: 4391109c64f21a0a7f6022960112027c5fa74d21
+SHA256: 1ccdf778e904b2e49ba4ffea57485881a794eb495e63b7520c0a2b7db8393ab5
+SHA512: 3bd4dd5a1a5fd1d7efbfbf5aa6efe5a2c5844227110876f3dcad9a0e684b7e42bd940d82300cd73fd7d9f72873c667076afc149cea15213d66e0ca0dc5873bb4
+Homepage: https://xorg.freedesktop.org/
+Description: Utility to print properties of X11 windows
 
 Package: xorgproto
 Architecture: all
