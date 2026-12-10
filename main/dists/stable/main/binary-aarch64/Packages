@@ -1597,6 +1597,20 @@ SHA512: c14bbcda3f2b2c3aee3b2b208732bdc85d614460801f4f931df7bb0cccf9ad7f5b14a4ff
 Homepage: https://www.gtk.org/
 Description: GObject-based multi-platform GUI toolkit
 
+Package: gum
+Architecture: aarch64
+Version: 2.0.2-1
+Maintainer: @termux
+Installed-Size: 14512
+Filename: pool/main/gum_2.0.2-1_aarch64.deb
+Size: 3357428
+MD5sum: 1a6e14ba2bfcb0a55b32a7b88d4f9118
+SHA1: af1ad25fc6cb729ab6151c7c8935b93677f5d343
+SHA256: 1f4361e4b1aec961e2d8c3dd480510814360d5cf1e5b51ac367c767c06b76358
+SHA512: 55edee8713f750d06b572ee3f9316203bef83110cbf11b87142b2d56d47c818e2c6eaaec15ab4e6bd914ef8fe9a825e500dcec4b3cfc97034b4fc2b0a49b25ef
+Homepage: https://github.com/charmbracelet/gum
+Description: A tool for creating minimal interactive TUIs for shell scripts
+
 Package: gzip
 Architecture: aarch64
 Version: 1.15
@@ -7936,6 +7950,21 @@ SHA256: 971cc7025c248fb783754fc6427b38ab0b7e5d258757ddabd92c4172cf627bac
 SHA512: 89c52890765f6c9293c34e360e56952e497a57b806b646c15ec9559ce1c3a8f8a0068d1debc345ef67e02e7d821445bae2de383f098c837ba3cb5f280635d02b
 Homepage: https://freedesktop.org/Software/shared-mime-info
 Description: Freedesktop.org Shared MIME Info
+
+Package: socat
+Architecture: aarch64
+Version: 1.8.1.3
+Maintainer: @termux
+Installed-Size: 720
+Depends: openssl, readline
+Filename: pool/main/socat_1.8.1.3_aarch64.deb
+Size: 196332
+MD5sum: 1609ce8417aafad01508dacb33aadc00
+SHA1: ad2e62a272c114c88ec64ddb12b20a749c5d1fa7
+SHA256: bc8c3ebd32ff9001fad5dbfbeb4662823ae85c1153c3a491c6bd6632c63046e0
+SHA512: 9408d26d8c5fd417613dfeea1dcf5c2625cae73671516728be723aa09b51d28ccc501a2ed1a0491030879a02d7c3c721a03917a629232abde4ccfeac0e027aad
+Homepage: http://www.dest-unreach.org/socat/
+Description: Relay for bidirectional data transfer between two independent data channels
 
 Package: sord
 Architecture: aarch64
