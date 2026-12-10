@@ -1549,6 +1549,21 @@ Description: Dynamic tiling Wayland compositor, as a library for the dev.omadroi
 
 Package: hyprland
 Architecture: aarch64
+Version: 0.57.2-7
+Maintainer: dev.omadroid
+Installed-Size: 81292
+Depends: abseil-cpp, aquamarine, glib, glslang, hyprcursor, hyprgraphics, hyprlang, hyprutils, hyprwire, libandroid-execinfo, libandroid-glob, libc++, libcairo, libcanberra, libdrm, libei, libinput, libmuparser, libpixman, libre2, libuuid, libwayland, libxcursor, libxkbcommon, littlecms, lua55, mesa, pango, spirv-tools
+Filename: pool/main/hyprland_0.57.2-7_aarch64.deb
+Size: 52226992
+MD5sum: 4e513e7e0639138df6ea7f69a489b3db
+SHA1: 8b2e75ddc15e0f59896b8edfdafa827c927a6455
+SHA256: cfc596c6c7079a802fbf296882c93150d6900a05b825cb1c7b7f14d15151e6b8
+SHA512: 2d0ff384d38bbda4017531ebfa78024592a882a10cc250f25728509d1e00cfe4a84e426a1f31263faff3cb33fba1be945f3bb14d650e6dc9bae5ff742e1d04ee
+Homepage: https://hypr.land
+Description: Dynamic tiling Wayland compositor, as a library for the dev.omadroid app
+
+Package: hyprland
+Architecture: aarch64
 Version: 0.57.2
 Maintainer: dev.omadroid
 Installed-Size: 80544
