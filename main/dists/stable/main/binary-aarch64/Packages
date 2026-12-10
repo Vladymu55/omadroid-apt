@@ -6393,6 +6393,21 @@ SHA512: 96c5b850c37ab54de8b793c38c7992151a5d945ccfe4da71f8a3b43c59251758cef6918b
 Homepage: https://github.com/termux/termux-packages
 Description: A metapackage that provides vulkan loader library
 
+Package: wvkbd
+Architecture: aarch64
+Version: 0.21
+Maintainer: @Vladymu55
+Installed-Size: 876
+Depends: glib, harfbuzz, libcairo, libwayland, libxkbcommon, pango
+Filename: pool/main/wvkbd_0.21_aarch64.deb
+Size: 43960
+MD5sum: 7e854d1344ebbe9e0286223b28223a36
+SHA1: e1ac5e6d3ad6eaf8be20c96b04ded9c9a24d8580
+SHA256: c66919000443abe1aa420be9a8e144b34f932c8fbe6d3f534889e42b2f9881d4
+SHA512: 6f30016bd256b758c621760ef0890a211843416ced543ea5bacfa77b9eb56d1d9ea5fef0afc674bfd2b7e103a666f351a89a33292bddbc24035a31d469d108fd
+Homepage: https://github.com/jjsullivan5196/wvkbd
+Description: On-screen keyboard for wlroots-style compositors (Omadroid: Danish letters, Super)
+
 Package: xcb-proto
 Architecture: all
 Version: 1.17.0-4
