@@ -203,6 +203,21 @@ Description: A very light linux rendering backend library (with dev.omadroid And
 
 Package: aquamarine
 Architecture: aarch64
+Version: 0.16.0-13
+Maintainer: dev.omadroid
+Installed-Size: 1864
+Depends: hyprutils, libc++, libdisplay-info, libdrm, libinput, libpixman, libseat, libudev-zero, libwayland, mesa
+Filename: pool/main/aquamarine_0.16.0-13_aarch64.deb
+Size: 409456
+MD5sum: d74879100109f3ea2a238a1c6cc397fe
+SHA1: 90e7a9b0b1292861f0e010462828cbc41d7cf295
+SHA256: ff9bfc632acf4fbf297cf69049b85fff367d64502de52ef1aac0d7dea801bb1d
+SHA512: d8c9e22b448e48aac519bdad0d45c192ab564efde9ca61a163124a7f05161be7c50bcf03246db976955e82b555facac7cb540a7e4b8963c05694b6c054af6d29
+Homepage: https://github.com/hyprwm/aquamarine
+Description: A very light linux rendering backend library (with dev.omadroid Android backend)
+
+Package: aquamarine
+Architecture: aarch64
 Version: 0.16.0-1
 Maintainer: dev.omadroid
 Installed-Size: 1760
@@ -8671,6 +8686,21 @@ SHA256: 9050c9e24af5ba4959a85a1c6ff9761fa66794951303ad05a0a0566708160848
 SHA512: b9df32437303a1430180338fc4264c0d7edcc0045d684919a73c34f7d51f5b7d0ee479c761a352ed5bd70995c3d43e1e1fb102c5570f3e027b5c17d58ec4dbca
 Homepage: https://savannah.gnu.org/projects/which/
 Description: Shows the full path of (shell) commands
+
+Package: wl-clipboard
+Architecture: aarch64
+Version: 2.3.0
+Maintainer: @termux
+Installed-Size: 232
+Depends: libwayland, xdg-utils
+Filename: pool/main/wl-clipboard_2.3.0_aarch64.deb
+Size: 28716
+MD5sum: b3259e6dd77f4fff0d8616f284a2015a
+SHA1: 36be4906d2718a76073d460e3791697981ed4310
+SHA256: a8b1d92a6050fef1eb301b6ef110bbcdd107783f788689b21c585f137c439e3c
+SHA512: 71d1d1dc0508eb0fde82e9e4822834c0bcfa2f15689fc6863da838fb625e0c1f80d15b7cf68f5145c59d8f9f4f7508b79d4c712469b6f21c265f58eed8d13df2
+Homepage: https://github.com/bugaevc/wl-clipboard
+Description: Command-line copy/paste utilities for Wayland
 
 Package: wvkbd
 Architecture: aarch64
