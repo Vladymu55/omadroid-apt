@@ -2186,6 +2186,24 @@ SHA512: a1cca8abbadec1b725d4ad1ad9ef04a46a25b090d8d44b5af65945914ba1f0c712f34e19
 Homepage: https://github.com/google/highway
 Description: Performance-portable, length-agnostic SIMD with runtime dispatch
 
+Package: htop
+Architecture: aarch64
+Version: 3.5.3
+Maintainer: @termux
+Installed-Size: 456
+Depends: libandroid-support, ncurses
+Conflicts: htop-legacy
+Breaks: htop-legacy
+Replaces: htop-legacy
+Filename: pool/main/htop_3.5.3_aarch64.deb
+Size: 131572
+MD5sum: ff51e33993f353056d10342ccf14935c
+SHA1: ac78cf2ae7d56508edb220466daa9fde82f1ab9f
+SHA256: 725559948f591d2ed13605a178e3ce4b7d04568b313b14e6fd2ce6e293693caf
+SHA512: 7b2417784966c88d46f3c44fe356a5469562d63ae95d2c9d4cdd9e827ef291fc3ef800f13130e5975593ff0070d93bc1eb8ce4708c0b6456fc5c4b644b3570f1
+Homepage: https://htop.dev/
+Description: Interactive process viewer for Linux
+
 Package: hwdata
 Architecture: all
 Version: 0.414
