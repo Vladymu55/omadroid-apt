@@ -89,6 +89,21 @@ SHA512: 94ee1eddfdeb88fb2e1db022b57f4a71e2ac8b867ca56f05909b350c190f08175ddd41e8
 Homepage: https://www.alsa-project.org
 Description: The Advanced Linux Sound Architecture (ALSA) - library
 
+Package: alsa-plugins
+Architecture: aarch64
+Version: 1.2.12-1
+Maintainer: @termux
+Installed-Size: 324
+Depends: libandroid-sysv-semaphore, libandroid-shmem, alsa-lib, pulseaudio
+Filename: pool/main/alsa-plugins_1.2.12-1_aarch64.deb
+Size: 28356
+MD5sum: bb3ac4da240f2a0db18b2e1d685bf056
+SHA1: d9b85dfc825bf0b01077fa88b592265d6d7bafd5
+SHA256: f8cefa71a2f53d1c6523be4aac9187493376936efed2ec5770a54ac2b56c4b20
+SHA512: 499437b40485b9c2460c9cbfe9847f16f132e909d21df3b3f3a97e74143e6d3b24c5560f02c4a4840addbf470f0b2fcb6a141b1f1a8d7e1f884cfa552facd3c2
+Homepage: https://www.alsa-project.org
+Description: The Advanced Linux Sound Architecture (ALSA) - plugins
+
 Package: aom-tools
 Architecture: aarch64
 Version: 3.15.3
