@@ -10446,6 +10446,20 @@ SHA512: 1b496c7e3fe0f9923d273b0e7595d0a2fcff36e85b1b42994b562b8f0668e0a768da299b
 Homepage: https://www.tcl-lang.org/
 Description: Powerful but easy to learn dynamic programming language
 
+Package: tealdeer
+Architecture: aarch64
+Version: 1.9.1
+Maintainer: @termux
+Installed-Size: 3040
+Filename: pool/main/tealdeer_1.9.1_aarch64.deb
+Size: 1219148
+MD5sum: e1a7993fbf204068e8041873e7f88f22
+SHA1: 88e1d41dd174064cd36d787142ac40053005d00e
+SHA256: 2ed24d7d02024cc1f652fed971c36b07916aaa3d1a3995e387f8c9b8dfdd1ad4
+SHA512: d9e1e4d60f9a31846e2477f55c7bd20dac1f69a5e70c6817639471fffeb9376f7e44d073572a7587bfa3847397579f90ef91ceefdb31c5f0362684d309fe7e4e
+Homepage: https://tealdeer-rs.github.io/tealdeer/
+Description: A very fast implementation of tldr in Rust
+
 Package: teckit-static
 Architecture: aarch64
 Version: 2.5.13
@@ -11275,6 +11289,21 @@ Description: Command-line copy/paste utilities for Wayland
 
 Package: wtype
 Architecture: aarch64
+Version: 0.5-1
+Maintainer: @termux
+Installed-Size: 80
+Depends: libwayland, libxkbcommon
+Filename: pool/main/wtype_0.5-1_aarch64.deb
+Size: 7528
+MD5sum: f0c25b35d01fdfd22fcbf717a8e6c666
+SHA1: f8e7a14138ace2cdbf073cc7b49d1d60623b1734
+SHA256: 314079c8eea68decd2241c29fee8729ace2b8072ff6f98e0e4e991413279dd2e
+SHA512: 4569d9957794d5dc763469e79bfa4021ccf75e8d517c8590b06eb6717afa1e8cb90b3888d3599d42c7a98bbd37bae7fffc73974a46a680e9ba070a31df596be4
+Homepage: https://github.com/atx/wtype
+Description: xdotool type for Wayland
+
+Package: wtype
+Architecture: aarch64
 Version: 0.5
 Maintainer: @termux
 Installed-Size: 80
@@ -11753,6 +11782,22 @@ SHA256: 15b4f73f45048dc3258f5d69a370326073355c3f4fcdd6d15315e94eb666c4ec
 SHA512: 06770b6b936a138f9d27d8bc1c6827c939db44cefddcc3fba2dbf603968b7121b5396f9da0722b365c740d74bd069e429c4bae025ff54963294319a62332d444
 Homepage: https://yazi-rs.github.io/
 Description: Blazing fast terminal file manager written in Rust, based on async I/O
+
+Package: yt-dlp
+Architecture: all
+Version: 2026.12.12
+Maintainer: @termux
+Installed-Size: 3060
+Depends: python
+Recommends: ffmpeg
+Filename: pool/main/yt-dlp_2026.12.12_all.deb
+Size: 2953520
+MD5sum: bb146bc18edbc62f1308fb9e534be9a4
+SHA1: 5d167ec92431098ed2d04ef0fd9262423a18832c
+SHA256: 515cbe066d198568f620fef441e4b94c5e327b05e5d73c2a0f6feae2d0622fdc
+SHA512: 12042974a89cee2e129c480bdd88d534b0765e865f7c68b1febfb3e70d909cdb813584ab288c93afc63859eb88d918e0cb60dd367580e8ad08fcd16b187a15ee
+Homepage: https://github.com/yt-dlp/yt-dlp
+Description: Command-line program to download videos from video sites (zipapp release)
 
 Package: zathura
 Architecture: aarch64

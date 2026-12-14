@@ -4,30 +4,30 @@ Hash: SHA512
 Architectures: aarch64 all
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 20:43:28 +0000
+Date: Mon, 14 Dec 2026 20:50:28 +0000
 Label: dev.omadroid
 Origin: dev.omadroid
 Suite: stable
 MD5Sum:
- 3428833eab3f0c979f3ae19f6bd7ed17              154 Release
- 500cf46a74a3e3d65809216e23b1976f           477698 main/binary-aarch64/Packages
- 817e6ca0a2a8acc68df065db5508792d           182269 main/binary-aarch64/Packages.gz
+ eedbb38fa830a5d9d71f20904f147cc4              154 Release
+ 5b4e9078650c5bf15c1f1348b7034990           479435 main/binary-aarch64/Packages
+ f5fee3e074b6b604b30f2fc7c6f05246           182952 main/binary-aarch64/Packages.gz
 SHA1:
- 5cc12ce2f54eac19bd452a00d937577860f9daeb              154 Release
- 5ef711efa96f956e205e6b71222790e3f3764abd           477698 main/binary-aarch64/Packages
- ad6065b5f49d269b18eb1c921a485bb4da2b4ca9           182269 main/binary-aarch64/Packages.gz
+ 4c1715a1dcc0d7e6f14558705876ab76a28bc320              154 Release
+ 917b46c2316fc76e2c604fc06cd3e1e44af92977           479435 main/binary-aarch64/Packages
+ 48de938912e078afd810b5f31fd3db649b1ba605           182952 main/binary-aarch64/Packages.gz
 SHA256:
- cedfc5275664414cf80a2e435573214d587afb55678f70dc812ad9ba492507ec              154 Release
- 3afdad53b8ec0c2bd093b74894bcf2547507f6761bed34bc554bb7f25e3c23da           477698 main/binary-aarch64/Packages
- 501acc8095e1bc517bf52b43939539963be374e935174d1af44a70e0c9d1a898           182269 main/binary-aarch64/Packages.gz
+ a61355a439203548067092f7d74e8341019ac12e5f264f5835abecb92294d0bb              154 Release
+ db1294a68483bae1181f616b10ebed77c5e2186087487caf36aadb1a66b99520           479435 main/binary-aarch64/Packages
+ a48b5bd739359445744bb2240d6b6b5ecae514e1a8ee880b3b299cff907f0787           182952 main/binary-aarch64/Packages.gz
 SHA512:
- 0f9fb6541eab4c6968af0aa756c2ed6ae148bb58cd0eff44457301459c31f15e76068caa4f9b983a332ee475536d8449fc37d82355a25e108348f31743b8b808              154 Release
- 430f7d6ba75efaf90fe2a22dd05a5309804255122dd6bfb05c9fa5dbfc3bea7a5332bb87638205a9c7498d9f42c1b3b394c7cb2d217821fb786e0469cd99be75           477698 main/binary-aarch64/Packages
- 365958ccb09138cd62b9b33591c10fc0b841f3e71cbac4898a848dd108ee729e5126e5595600863e9272c488482c0f471c65bb55aaf1063b75c3406eeb752d56           182269 main/binary-aarch64/Packages.gz
+ 8a3af26392eac49fb57c23d0d3eeba83b32e51432291bdc965521462d21b9345d60cdf73d30e409667bd866dfaeb7d0bc769dccb80a57bb57fcdc7eadae081d5              154 Release
+ 923745364d75f2e198885545852fb1265160f984259b7250a0757d086e3ec8555addf54a15c522835cc2f9ab81a1e9e73d18fadc39ff9d0b4e06652fddfc2969           479435 main/binary-aarch64/Packages
+ b561d18c0e642cc9d08548b093654222e63217970fb3b5142630a0cf6d8dacaa6171e42b31d12bc23cf43839574042a3c73d2f031a550e05756770cce0775834           182952 main/binary-aarch64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQTu4DF8CG7v9Q02eVx1yfnBcTy4gUCayBU8AAKCRBx1yfnBcTy
-4kdBAP40vhyRUpmjEdb7w/Q8/GoG8bLtwEdDZ7T1k7VFKAiLlAEAhJSnp7TBOpsw
-KD3qBTNdgfjA39KVYk1YOwLjwRE29Q4=
-=fivX
+iHUEARYKAB0WIQQTu4DF8CG7v9Q02eVx1yfnBcTy4gUCayBWlAAKCRBx1yfnBcTy
+4nxYAP9dKJj3PYEZgizZBfBmJcE4D1OuoHfkW4a2ptd0gapk5wEA92LbXpGH+ysb
+AhH87ZWUNHKzOHb5YQFyvcaYnoRx0gs=
+=24Qf
 -----END PGP SIGNATURE-----
