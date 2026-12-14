@@ -78,14 +78,14 @@ Package: alsa-lib
 Architecture: aarch64
 Version: 1.2.16.1
 Maintainer: @termux
-Installed-Size: 2308
+Installed-Size: 2304
 Depends: libandroid-sysv-semaphore, libandroid-shmem
 Filename: pool/main/alsa-lib_1.2.16.1_aarch64.deb
-Size: 451436
-MD5sum: f37d61583d05be99102a14744a1acb0d
-SHA1: ea58f3270a5cce2385d6fa6140fb5b6af8778491
-SHA256: 2663cb69eec0e124d56501293d078e53fe965f2b973fde80c4f1d52e3b0d7e81
-SHA512: 52ca0c5790b5c1d8c17a88290b861f876b0c9bceeb040eead357a3cabb145ad8d22c9083b4548b057f2c3d9ac34ac03b313994292dbd36c0153defd66ab9a9a0
+Size: 451940
+MD5sum: 1055f535e8fb98a9d7843dc60985f8ca
+SHA1: 401d27ce64f06e867835837e5d0df837bd6f86a6
+SHA256: 63ddf96ceb6cb6842a56d735e97b063686188037a82b6e1bf6c5a376e1cd7dbe
+SHA512: 94ee1eddfdeb88fb2e1db022b57f4a71e2ac8b867ca56f05909b350c190f08175ddd41e83cb97e900fbfe67380736184b56f040f33a1212d8f02173061dcf1eb
 Homepage: https://www.alsa-project.org
 Description: The Advanced Linux Sound Architecture (ALSA) - library
 
@@ -817,6 +817,21 @@ SHA256: 94f3934158a0413d79a2893d88a6bbd45fdc0a92af592ed06f8726ffedc8dee4
 SHA512: 87cb9c7ee2bd120f285bae30df220944d84f9ee665cebb1c8ec1254e27d6fd940e8dd65a37c4ebffcc6a2773279b6afbc141189fa8447251b9c9c6b8b24a91ea
 Homepage: https://github.com/CLIUtils/CLI11
 Description: Command line parser for C++11
+
+Package: cliamp
+Architecture: aarch64
+Version: 3.0.0
+Maintainer: @termux
+Installed-Size: 36760
+Depends: alsa-lib, ffmpeg
+Filename: pool/main/cliamp_3.0.0_aarch64.deb
+Size: 8720376
+MD5sum: f0ff2ef7bc475768c67d9eca73da7694
+SHA1: adcff2f460cc25cddd48757ab324d109c952b95f
+SHA256: 724cd0b4b05058bdf1dd616734a348e0b929b38a43be53cc163cf8e3acee87e6
+SHA512: 284ff35ff04590395be51f094bf3b363765a4d49003b9ece149fe10953dbb108058591df18bdcf3d42c98910a55f781e34e75b7c9dd62ecb9aac470f16e6cb91
+Homepage: https://github.com/bjarneo/cliamp
+Description: Retro terminal music player inspired by Winamp 2.x
 
 Package: coreutils
 Architecture: aarch64
@@ -1976,16 +1991,16 @@ Package: graphene
 Architecture: aarch64
 Version: 1.10.8-3
 Maintainer: @termux
-Installed-Size: 1940
+Installed-Size: 1936
 Depends: glib
 Conflicts: gst-plugins-base (<< 1.20.3-1)
 Breaks: gst-plugins-base (<< 1.20.3-1)
 Filename: pool/main/graphene_1.10.8-3_aarch64.deb
-Size: 190624
-MD5sum: 185e6f07ba6b6d1737870a20ec0b95a7
-SHA1: 967a6d750093c4addd6e0fab0dd747c5c0f2ee10
-SHA256: 01af628cc10aab9d4cedc4dab6d10573ef50a62129dff3702046ffbcafaf2a7f
-SHA512: ec64c59f1e29d815410f17a1cb0f6a5a52a90f77d137eb0fd439dd3f6997117a35367ed647e734b6a2f22013c1e868d55d24cd120d459bf35c782c483447702d
+Size: 190520
+MD5sum: 5f44c87e0d0dbf95bad33bb16ba73890
+SHA1: d308988572568af751fbfea7f3a037757e250446
+SHA256: 4ea4c3d0c97709c757946e73714e48e57466103be78b5dc14bfcd07f542e844e
+SHA512: ebd756cb227f502fa5f0b4b74b47f1cb3d8c1094ac3443393e7c83c7b6e07db573569cc94857842751f69662362bd5ff136eba80714430570e8b7d483cd09a51
 Homepage: https://ebassi.github.io/graphene/
 Description: A thin layer of graphic data types
 
@@ -2056,14 +2071,14 @@ Package: gst-libav
 Architecture: aarch64
 Version: 1.28.9
 Maintainer: @termux
-Installed-Size: 284
+Installed-Size: 280
 Depends: ffmpeg, glib, gst-plugins-base, gstreamer
 Filename: pool/main/gst-libav_1.28.9_aarch64.deb
-Size: 78020
-MD5sum: af5b96db5b7f3ed655bb9b4e3a63ae39
-SHA1: d4ab78d0c2b4a922b44b07aaaedaf88919c4af9e
-SHA256: b26352595a2b85ababbfdc92e45d3302819ea5f21f3c327ff5b56f704a25ec01
-SHA512: 619b6c4eaf6cc78fa3130e0653fd7aa11ac4f0ca529effc2ff3983e2815ab9bf272ef09d9899db599e29085136f3cd9702bf86f3259b42ad8cc9d4086381aae3
+Size: 78092
+MD5sum: 0eaa919cbf24cff2a8e2d3ccc02a8cd3
+SHA1: 58184f706f8663ab050d2eac5ade1ef77bf07a8f
+SHA256: f7032176f09809494ceea5deaf996e806d4f9cd67e274ebc71e5ffc63c14e07c
+SHA512: 38adfa274be7680ab68a23bca69b824f5b33470b501085a47bb5f637731d229a582e0e6e71535f5569f08f862353171095dbd26b41f7a9029eccb73ab0a020e3
 Homepage: https://gstreamer.freedesktop.org/modules/gst-libav.html
 Description: GStreamer Libav plug-in contains one plugin with a set of elements using the Libav library code
 
@@ -3372,10 +3387,10 @@ Installed-Size: 32
 Depends: libandroid-sysv-semaphore (= 0.1-1)
 Filename: pool/main/libandroid-sysv-semaphore-static_0.1-1_aarch64.deb
 Size: 1708
-MD5sum: 4d039cf6dedfd66dfe9ce10901e41a4f
-SHA1: c49d959762b580a020f59a1b0e0252d9d10499d0
-SHA256: 0c77e7803d1308ef4c6a88f4768902c96d8513fd68cea6ee643c7b1e4ad64418
-SHA512: e5d77d4933e07a1b00490f5bbafbf341395d044db2bb33edef5bffc6cbba3371300f3d8137437e1977d1c056f71ae41d0b02a261659799657b7a64ddab456a69
+MD5sum: b0346d6a93b3931c21d39b134cd402ea
+SHA1: 8433b5e7bc7a45daa0585312d938b348620d72ea
+SHA256: 9d4bd5828ecc971db24d4d8d1cabe6ce73fb9128b97dd9d7a83cae2d90674e29
+SHA512: 0eb979c263f0abbb4854e4805473e598551530504c0769dbe67bef3d43ecdf7fa0faf523999293d50b44e7e731d7f7d462150f8a117d61913bfe6b9b849fafe8
 Homepage: https://android.googlesource.com/platform/bionic/+/refs/heads/master/libc/bionic/sys_sem.cpp
 Description: Static libraries for libandroid-sysv-semaphore
 
@@ -6431,11 +6446,11 @@ Version: 2.8.2
 Maintainer: @termux
 Installed-Size: 252
 Filename: pool/main/libsrtp_2.8.2_aarch64.deb
-Size: 45432
-MD5sum: 6bbda0d391400e1d1b3f22990cbfe59f
-SHA1: da35643a52644a106d8e8f09e3869a38e91df1e2
-SHA256: 6263c4569d0f9a2e20e8006757d04b6e71e49b805459325199d23c30657de111
-SHA512: a4b4f87ccb297bbadc1b2f0348554b02af7a98bc17a76b98edf83f698f9b52a482193ba5b25ab18bb1ab74b7807c6413a92b46c146e5677ba26aa2d0bd9a5ae7
+Size: 45436
+MD5sum: e333e394c9b63a9b7bcb5de903a23822
+SHA1: b2064cc87a70414628a23d61e3dbb8577fb188e5
+SHA256: 3436c6f83a7d050eabf0be09b0151b457403af6d9fec28b1ab0a776f091ff718
+SHA512: 4343b9779855062d67b8fdbf80d80d8ecfb56010259e0d97cd22d9315ecddac94c9a2afe11be22301f5fa3c6ebb48d5d29ec68b433787255875f1e2a44422a8a
 Homepage: https://github.com/cisco/libsrtp
 Description: Library for SRTP (Secure Realtime Transport Protocol)
 
@@ -7758,14 +7773,14 @@ Package: libxv
 Architecture: aarch64
 Version: 1.0.13-1
 Maintainer: @termux
-Installed-Size: 224
+Installed-Size: 220
 Depends: libx11, libxext
 Filename: pool/main/libxv_1.0.13-1_aarch64.deb
-Size: 31776
-MD5sum: 7a935df3f1bbeda85483b6e45160de41
-SHA1: c89cb41355adb4c92369e28e7cba235ad8f7b250
-SHA256: be0c81edb49bdde0d28e74af10c3f345adbaa2c95bc92741adad3ee7714422d4
-SHA512: 0796e08a176d59616877627bc57c8ac60d85d16bb9d57855cce8d07393dcebd179f6546446ece3d4cdb2fca92c44314a5c6dd65cc79999abbd3a80d1344ed574
+Size: 31772
+MD5sum: 5e8cce4e15f2867f2b3b897bc453e685
+SHA1: ea9b209fd37c3fd8c1eddd306ca3d17e08872312
+SHA256: 69b9f4ae9d3e8b40959b60afe41070b9dec05664a3c9a3f62a82bc4c7be6e1fc
+SHA512: 94ee074bd3cc1738280cd04392ac4572950a6c4e5acc159f1462603741462e937addb0539334be59e21e6b4fdaa2a0909d984e00afc8260d5cbbdc421c64e47f
 Homepage: https://xorg.freedesktop.org/
 Description: Library for the X Video (Xv) extension to the X Window System
 
@@ -8521,6 +8536,21 @@ SHA512: f1da2c1d6411897a7619133d3b1150947544fdd43eb8da8b6f50e387fdb72c9e0361f2f5
 Homepage: https://www.mesa3d.org
 Description: An open-source implementation of the OpenGL specification
 
+Package: mise
+Architecture: aarch64
+Version: 2026.12.3
+Maintainer: @termux
+Installed-Size: 206352
+Depends: bzip2, openssl
+Filename: pool/main/mise_2026.12.3_aarch64.deb
+Size: 45888040
+MD5sum: 4c330d39daac282298915cdedcc7be5b
+SHA1: 08771fcf7ddca3e8dc30b2c2a06935c95014de6f
+SHA256: ae5cf3e6b7d69a8599a0ab10399879600ce7bd16d0ea312f50459b4a1aff0632
+SHA512: f29030afa3d28e626d745dbfbb12bce51c36e01865db21aa9f0c3f1cd5f49ce31a14febe207fbb3ba73752cd5f742b97af8db08ff80a882ce606ad551dbcabfb
+Homepage: https://mise.jdx.dev/
+Description: dev tools, env vars, task runner
+
 Package: mlir
 Architecture: aarch64
 Version: 21.1.8-3
@@ -8830,6 +8860,21 @@ SHA512: 713b364de36eda45169b60564c08994b4504bf6c14474b58e87fb026b3fc7c0b203f6465
 Homepage: https://github.com/omacom-io/omacalc
 Description: Omarchy's calculator
 
+Package: omacut
+Architecture: aarch64
+Version: 0.8.4
+Maintainer: @termux
+Installed-Size: 692
+Depends: ffmpeg, hicolor-icon-theme, libc++, qt6-qtbase, qt6-qtdeclarative, qt6-qtmultimedia, qt6-qtwayland
+Filename: pool/main/omacut_0.8.4_aarch64.deb
+Size: 183612
+MD5sum: 547b68ad0dd165c978410b3c98c67786
+SHA1: 03d62f172428e326d41e9a5350b52b129523f816
+SHA256: 4c19a0528934b154652b20da1e16034bbd093e1f2ddc22da6b1afef96d0c871d
+SHA512: 44098caf39daf7192e45c871ea4cc128bc3c5cb805067dc936537bb22b198add30fed1b0b60e8d4b30229803dc871fa0f1c88113100a1b9484b0182dc78bebb6
+Homepage: https://github.com/omacom-io/omacut
+Description: Omarchy's video trimmer
+
 Package: omadroid-egl
 Architecture: aarch64
 Version: 0.1.1
@@ -8923,16 +8968,16 @@ Package: openal-soft
 Architecture: aarch64
 Version: 1.25.2-1
 Maintainer: @termux
-Installed-Size: 3144
+Installed-Size: 3284
 Depends: libc++
 Breaks: openal-soft-dev
 Replaces: openal-soft-dev
 Filename: pool/main/openal-soft_1.25.2-1_aarch64.deb
-Size: 776688
-MD5sum: 9d9ed99da7fd3acd88de3213012ef88d
-SHA1: 99d84e9180019c23519cfca840adf873cde80f1d
-SHA256: 43ba987d348a9bb1912641b8a5568c389d9dfab7c1faa6fada8676abd33dc09f
-SHA512: 40114b8a5f251cc4b27f04151895dac6d42ceca4f3c48650950a84d7b30efe94494753b2dac24eca7c8be42e5f4b6dc080aef54406ad75cd79928fde15c996eb
+Size: 816332
+MD5sum: 35d57349c4bae6b643048e10d93a4279
+SHA1: cc96732f2b8b15a70252de52efd1e87ff575272a
+SHA256: 87248ebb6e50252e61d37b584763f883d133f6b6844cd36356f7e8c793cec2bb
+SHA512: 3b07b7e21f14bc7def7ae28956d0d26b9dc4b3249b1922a35b0e2f435e6efbcd5d04899e7d91e169b5ae8ea280856b911a05b1f338dd4e44ad83dca924279faa
 Homepage: https://openal-soft.org/
 Description: Software implementation of the OpenAL API
 
@@ -8989,11 +9034,11 @@ Maintainer: @termux
 Installed-Size: 1012
 Depends: libc++
 Filename: pool/main/openh264_2.7.0_aarch64.deb
-Size: 311452
-MD5sum: 1329b49c454112e782f50bec1d5121b4
-SHA1: 51fc240d74887b028575d182b5768cbe035d9af1
-SHA256: ebfebd8bd1d58e0711082ca3b37f070042d865a9900f0031254b9ea5afa0c65e
-SHA512: 9ebfae6bb66d4613c2bf8f868c5475f73b1c8fc657b3c878ca83f5b7f192145af726d7fde1fc1a02f7d8ba3581674c7dc0adc28d0bf630f3e270ff2324653fa7
+Size: 311516
+MD5sum: ffedb074f8cf8378c50d7ad59a572ecb
+SHA1: 922383f996d5940c205e0ac378380f662a4f917b
+SHA256: 661422f2affa39f2968f5c321654030e2f6fe54b439a144521738e231c684e38
+SHA512: 9c2b5bd3b3e544dbe6f122bddffc4c7f70cd2c565315ce44bb147454586147362206fef523b2a00a9addd82abacf00a82c5bd136b5a61840599f7d21deceec0e
 Homepage: https://www.openh264.org/
 Description: Codec library supporting H.264 encoding and decoding
 
@@ -9004,11 +9049,11 @@ Maintainer: @termux
 Installed-Size: 276
 Depends: libtiff, littlecms, libpng, openjpeg (= 2.5.4)
 Filename: pool/main/openjpeg-tools_2.5.4_aarch64.deb
-Size: 69864
-MD5sum: cad3841dd30d46797fb678527e95ad48
-SHA1: d74225bcc39ccf6335be5d7f6dbe500311e5de15
-SHA256: 470e010bf2a93ea4f1581498f638f7b401bae0e92a2f6f868f2a570f9893f8aa
-SHA512: a8477b3d61d2d1c752c826ad1ab86e2cf019836e7a0b21e3bff5d2152d248b911ac1c26cb9ac4d20b515d5190854426f5347ff040e25f9fa4ba1eed2e02d2e44
+Size: 69840
+MD5sum: 86144298a4e56a9c808e2e9cea030313
+SHA1: 4c5d390a89107fd9407c22321565568402915d5c
+SHA256: a85e6758d99828bfe5a5d11c1f51812ec91d612f47d3df6f00159d3d48f8374f
+SHA512: c08a74e50f423e33373fd179ee9e12b6b158510a323c822993a7789937fc5f9cdfa35908b0ef25c6464fb6fbdc056e0d088da7788cf9b0189b966fb8e83deb11
 Homepage: https://www.openjpeg.org/
 Description: Command-line tools using the JPEG 2000 library
 
