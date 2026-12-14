@@ -1329,6 +1329,21 @@ SHA512: eb37a0613924e33b39fd283e230638192b262aad88a81509fe6e672996fbdc782625b966
 Homepage: https://www.gnu.org/software/findutils/
 Description: Utilities to find files meeting specified criteria and perform various actions on the files which are found
 
+Package: firefox
+Architecture: aarch64
+Version: 161.0.1
+Maintainer: @termux
+Installed-Size: 289304
+Depends: ffmpeg, fontconfig, freetype, gdk-pixbuf, glib, gtk3, libandroid-shmem, libandroid-spawn, libc++, libcairo, libevent, libffi, libice, libicu, libjpeg-turbo, libnspr, libnss, libpixman, libsm, libvpx, libwayland, libwebp, libx11, libxcb, libxcomposite, libxdamage, libxext, libxfixes, libxkbcommon, libxrandr, libxtst, pango, pulseaudio, zlib
+Filename: pool/main/firefox_161.0.1_aarch64.deb
+Size: 70720512
+MD5sum: bf6040c407ec70ad68499c965ab444bd
+SHA1: 2da4710e5c90d17f336acb914fdaeb42e4d65d6e
+SHA256: c7e163a481c572d4f2493381e2bb535fc4e45b20eb411406647e29432a47c48e
+SHA512: acc2831d21fbb21497aee1a4970616b727da52704bff3067696ee122a5b9bf25a2a47d8b31581f6924e12b935e3a9061f315d44ecbda0bb798127e461ba31d2e
+Homepage: https://www.mozilla.org/firefox
+Description: Mozilla Firefox web browser
+
 Package: fish
 Architecture: aarch64
 Version: 4.9.3

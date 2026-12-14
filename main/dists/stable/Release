@@ -1,23 +1,23 @@
 Architectures: aarch64 all
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 11:24:37 +0000
+Date: Mon, 14 Dec 2026 19:11:50 +0000
 Label: dev.omadroid
 Origin: dev.omadroid
 Suite: stable
 MD5Sum:
- 1a2db988a62d1fc9e0a27951a3586d6e              154 Release
- 9f929a3f651e8ea44b3d96cb12654193           472069 main/binary-aarch64/Packages
- bdf8c4649953eb548568ed2e5b3771c6           180017 main/binary-aarch64/Packages.gz
+ e16a3daaaf19785f57686a2df0fe8562              154 Release
+ aabf8e8b53afdb52b5589762e67efd54           472964 main/binary-aarch64/Packages
+ f1fc4c31d394c9da6829258b61de7368           180402 main/binary-aarch64/Packages.gz
 SHA1:
- 4b0db0e0de62ca3a01f2ea11b3ae183b0039073a              154 Release
- ddfb01403356626f5e4d3defc79d842e9b444c23           472069 main/binary-aarch64/Packages
- 2ac24d55291798b971cad21c5b9620bae215f687           180017 main/binary-aarch64/Packages.gz
+ 80a9cf4cdc4b3981ec6a9894d78ef1be1be1a86d              154 Release
+ ac5e179f1cd23390caf1dcee0a9b6e307699c37c           472964 main/binary-aarch64/Packages
+ c0dcbc0cb2c16f37453759a91d90397c747c0947           180402 main/binary-aarch64/Packages.gz
 SHA256:
- bb1ea6ac5b1d03e57e38bf0134e5e5c4a768d8a8380c8d771e719c1d06d583ec              154 Release
- a9cb6bf7b12208ea79747d4758ab4f382fb8497654a18a7385e4374d21ec76d7           472069 main/binary-aarch64/Packages
- ac8ac87bee81b636a504467d7716697e42a02f03110caa562a4b40c38e7819e7           180017 main/binary-aarch64/Packages.gz
+ b0cca84e905073276374afb410f07de8cf4300a7b5169503fa5521d32a54974a              154 Release
+ b11f2a2a6bb85ad11482e189bf7c400e6160a768ca43bd5fe7970a4bef934451           472964 main/binary-aarch64/Packages
+ cbabd7347627fcb16ff3aea5a754e92cb4709767c871944b1e84ced5426eef97           180402 main/binary-aarch64/Packages.gz
 SHA512:
- 162ed29791b52ca26060cde098d079b4dd5401ccbff385ae95ab97988c7963f4f7b40c9aa00bf31eccbead86975f868308a8ab5162ef82f92a0abb8f1a9953f6              154 Release
- 66e9c8296acea142f63937d66df312bcff6f7dc4558dd31f2d2db4297cba6120d480e6029d025f734cd1769f025b2d027a807459484a9abf454a6c90c682ad9d           472069 main/binary-aarch64/Packages
- 39d6fa88c068c2d4c410fabc4e80c1e36c8d3fa7e460bb7b91541fca416b05f14fab4b326ebfa97fc3e86a6e08c634080d622545bb888ec51ada0ec2db894d61           180017 main/binary-aarch64/Packages.gz
+ cc755223479469257d08cc23c49e7e4f01c3f4fe2c8bf70c75ee11ab596ade79a2b1a1a03add12acdb1b26923540152bc736b57e259c4f9777bd37e2eb6d6d1d              154 Release
+ 4eae4eaf70c9de07653c664529c3f3bd9283c0c1a4433d9631fa2eacf52b84ce8c322925ff890a6490a31dbf17237de6a941f882c7978bcff6a9d0348d365596           472964 main/binary-aarch64/Packages
+ 0a06f2a093d3d990f97cea3991fb4a3df360b96a0747854737c9cdb34ce12984c5535a37b57792fdff7a28072adab8dc6a137a31cea50715b5d68ac1babe6590           180402 main/binary-aarch64/Packages.gz
