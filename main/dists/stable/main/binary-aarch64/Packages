@@ -2037,6 +2037,21 @@ SHA512: 5138514e55583ac110a39fb58b98b09e057300e8cbc5d2419cfd49d48d6ae0277632fc1f
 Homepage: https://www.gnu.org/software/grep/
 Description: Command which searches one or more input files for lines containing a match to a specified pattern
 
+Package: grim
+Architecture: aarch64
+Version: 1.4.1
+Maintainer: @termux
+Installed-Size: 84
+Depends: libandroid-wordexp, libjpeg-turbo, libpng, libpixman, libwayland
+Filename: pool/main/grim_1.4.1_aarch64.deb
+Size: 11248
+MD5sum: 29fef3529af73fb3f66224c54eccda53
+SHA1: 5f505ce6785c17f47e2c1775f199164087243210
+SHA256: e1a9112bbb2e5a5164775eccb59809a46a5562212000c010f4160f7b5225645e
+SHA512: a5bdd6dd79a376efbfe55081a98913647518119ec1856af7c2d09341e4759f9b17d27059b2f8dd3fceb1ae7cd81f4696fb51e3136afb3908404505a1e4f99d34
+Homepage: https://sr.ht/~emersion/grim/
+Description: Grab images from a Wayland compositor
+
 Package: gst-libav
 Architecture: aarch64
 Version: 1.28.9
@@ -2518,6 +2533,36 @@ SHA256: 77a5be71659b7eecef2827095794f1f1c661ad1df768990df3cb8baf7a92636a
 SHA512: a496ba4de2c6c30b7e12abf17fa8b5e6e59d892fb0d5c821b2a6b2dda7b71c21c885c386de66d69cc2ac3c83509d3225f44905091281893ffc5ed711a2d04ce6
 Homepage: https://github.com/hyprwm/hyprlang
 Description: The official implementation library for the hypr config language
+
+Package: hyprpicker
+Architecture: aarch64
+Version: 0.4.8
+Maintainer: @termux
+Installed-Size: 460
+Depends: hyprutils, libc++, libcairo, libjpeg-turbo, libwayland, libxkbcommon, pango
+Filename: pool/main/hyprpicker_0.4.8_aarch64.deb
+Size: 94324
+MD5sum: 22b294f4fff4cddde899808d311382d6
+SHA1: 001c379937889d5a301940e1ececb95d140a8a6d
+SHA256: 36a9a68d672ec7c4eb4a220a8f39450a778938bf2c2d7ec1e6ecdd79c075be42
+SHA512: 5f87ea1f21f9ee051ac7c177de03d02839d33694a49c8a8d373329db67045e31d5b04be62984b0769d4a85cc198bcf68199408f258dd4d69d1146105d778c551
+Homepage: https://github.com/hyprwm/hyprpicker
+Description: Wayland color picker that does not suck
+
+Package: hyprsunset
+Architecture: aarch64
+Version: 0.4.0
+Maintainer: @termux
+Installed-Size: 352
+Depends: hyprland-protocols, hyprlang, hyprutils, libc++, libwayland
+Filename: pool/main/hyprsunset_0.4.0_aarch64.deb
+Size: 82928
+MD5sum: 4f69b395796d3e1b53559eac0f4f653b
+SHA1: ef9d84f6620c9fbd9eab00d7a98b1c96326db4b7
+SHA256: 49739941ddcab520f37d772f7b1127ef964d3e159470bc4781fde985b3be9acf
+SHA512: 7066bdfdb0c68e48e48e849c80413abc0be412a14ea7f0050e7bb7ec5d521ec44d9a072686d126835b58bc26dacfb830348078aa8edf972cd50855f68379cc2a
+Homepage: https://github.com/hyprwm/hyprsunset
+Description: Application to enable a blue-light filter on Hyprland
 
 Package: hyprutils
 Architecture: aarch64
@@ -9096,6 +9141,20 @@ SHA512: 7e5c800243894877b527b3063390fc0cd84e13669b5f09e8867b40b7d42d31086210b2ce
 Homepage: https://www.openssl.org/
 Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
 
+Package: otf-font-awesome
+Architecture: all
+Version: 7.3.1
+Maintainer: @termux
+Installed-Size: 776
+Filename: pool/main/otf-font-awesome_7.3.1_all.deb
+Size: 291220
+MD5sum: d2855d1d96711e2771e741af263d83af
+SHA1: 2c17b4fdccec5c0da2cd944615186e9a3309330f
+SHA256: a62d6580d162bc20912f48ca689fbd863d0f4c60917a27c67ddfc3bc52a9a3e3
+SHA512: fe88a817a757def713dbafd3f622d50e198d711a8e32b8ded825681251366d08ce90592dca21a44ac8af5c9a826ea420242c5324a66899ab2c81223a50bbe34c
+Homepage: https://fontawesome.com/
+Description: Font Awesome Free icon fonts
+
 Package: p11-kit
 Architecture: aarch64
 Version: 0.26.6
@@ -10068,6 +10127,21 @@ SHA512: 89c52890765f6c9293c34e360e56952e497a57b806b646c15ec9559ce1c3a8f8a0068d1d
 Homepage: https://freedesktop.org/Software/shared-mime-info
 Description: Freedesktop.org Shared MIME Info
 
+Package: slurp
+Architecture: aarch64
+Version: 1.5.0
+Maintainer: @termux
+Installed-Size: 96
+Depends: libcairo, libwayland, libxkbcommon
+Filename: pool/main/slurp_1.5.0_aarch64.deb
+Size: 12488
+MD5sum: 242001afd8963628deabe36d381b27f4
+SHA1: 58153aa656d9b407bafe42ee89f48727241cae08
+SHA256: 29f3a133271200f69f972c87461862e12a8fb300221c654d0946201b5ed1d6a6
+SHA512: c28e24aa11b7aa68622e2ce6b1d99f22d15f0d1f443f73c6c44d9784fe8ea6dc5d686aec048ad65683a8957af217319aa4d6566a2732e9e78372f84d1ef3b4df
+Homepage: https://github.com/emersion/slurp
+Description: Select a region in a Wayland compositor
+
 Package: socat
 Architecture: aarch64
 Version: 1.8.1.3
@@ -10832,6 +10906,35 @@ SHA512: 749baeecdb1f58ef74b5f7e7310ffad75afc6ae8255bd0ec31f4a2632a20c8e1629d4426
 Homepage: https://dejavu-fonts.github.io/
 Description: Font family based on the Bitstream Vera Fonts with a wider range of characters
 
+Package: ttf-jetbrains-mono-nerd
+Architecture: all
+Version: 3.5.1
+Maintainer: @termux
+Installed-Size: 237736
+Filename: pool/main/ttf-jetbrains-mono-nerd_3.5.1_all.deb
+Size: 18955784
+MD5sum: 68fa40de9b9412ef0d8449c46ffd2d0b
+SHA1: b54ce147d1840a9eb5019717ee0ab1453c691ce0
+SHA256: c3aedf474d0a164e8ff484ba0fa113ba0cc2517c3c4c53dccc822747e223f009
+SHA512: 9168fafccd0fd931623bdc707057c00a5ff4d88902457e867fba8859cd30c699cf82f725808671a398e1db05111e5bc8c2e0ae35b424d26b6b8be6f506d6754c
+Homepage: https://www.nerdfonts.com/
+Description: JetBrains Mono patched with Nerd Font icons
+
+Package: ttf-noto-color-emoji
+Architecture: all
+Version: 2026.09.24
+Maintainer: @termux
+Installed-Size: 10540
+Depends: fontconfig
+Filename: pool/main/ttf-noto-color-emoji_2026.09.24_all.deb
+Size: 9637324
+MD5sum: 8f5572a502f8a1bcd1d2eeaeecffc661
+SHA1: 4e7e1a801aa6bc4c0acd1de5d09e45abac8fb689
+SHA256: 5fdfa032ca4af824536fdfbdb5da77d6fdb608b555526d59a0c70ac75d38a2ac
+SHA512: f61a7d2ed22eefa947ba522ad686705fb67e0d9895b1214350e1652048bd2e8a5a284b02a389456266369aadacacb28f96f06786d400424e6a9e4b57e08ced1e
+Homepage: https://github.com/googlefonts/noto-emoji
+Description: Noto Color Emoji font
+
 Package: uchardet
 Architecture: aarch64
 Version: 0.0.8-2
@@ -11169,6 +11272,21 @@ SHA256: a8b1d92a6050fef1eb301b6ef110bbcdd107783f788689b21c585f137c439e3c
 SHA512: 71d1d1dc0508eb0fde82e9e4822834c0bcfa2f15689fc6863da838fb625e0c1f80d15b7cf68f5145c59d8f9f4f7508b79d4c712469b6f21c265f58eed8d13df2
 Homepage: https://github.com/bugaevc/wl-clipboard
 Description: Command-line copy/paste utilities for Wayland
+
+Package: wtype
+Architecture: aarch64
+Version: 0.5
+Maintainer: @termux
+Installed-Size: 80
+Depends: libwayland, libxkbcommon
+Filename: pool/main/wtype_0.5_aarch64.deb
+Size: 7552
+MD5sum: 3a474c4d36df2c5d88329d3762988b3c
+SHA1: f7e473783aca7df11bee3f978f402a9c1aa76ffc
+SHA256: b3777cd49b97894edd69642988803c750464861d5231554cee99c8b58ab7e827
+SHA512: cb6ef517e28aecfe187c5c82f55a59fe8d638b270be1238187abdbfd504128d9c77469324e62143a24f96ce23aa50a4a24de9f36900f3d889f14245a439550e8
+Homepage: https://github.com/atx/wtype
+Description: xdotool type for Wayland
 
 Package: wvkbd
 Architecture: aarch64
