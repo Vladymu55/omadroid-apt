@@ -670,16 +670,16 @@ Package: c-ares
 Architecture: aarch64
 Version: 1.34.9
 Maintainer: @termux
-Installed-Size: 1128
+Installed-Size: 1140
 Depends: resolv-conf
 Breaks: c-ares-dev
 Replaces: c-ares-dev
 Filename: pool/main/c-ares_1.34.9_aarch64.deb
-Size: 200704
-MD5sum: 4a4d181d56b24033447c3cff8923c877
-SHA1: 6cd0d14afcf7a516aea7e7d792a16ab99ac14517
-SHA256: dc5f8a41052b4eb3a428d488652205c1b807443b6ac7984572ea1163b8477c3a
-SHA512: b508498745f42d498ad1f1ceebab9abfcbee3666c6999d7eaac974569c6a83d4f44eccd45b59e931589cc134c4119480632d10bb5ee26d2e1559d44fa3e728c1
+Size: 200224
+MD5sum: 1bca93edcde5cb6001d7df070faebff4
+SHA1: 8ed59729adf7085417c3336883dd28da7c3e3681
+SHA256: 101e723c97adaee56d5c39bdf454c3cad6dccab8d3c748ad7564984ec0b0f061
+SHA512: fb82446885792613329bc3a1e2ec27071e6fe0bc3d91d9a33423cf6474f7945acd95fde6ad10b7d01c7deae5ee974a1919c740a06a057f4f1a87824dda5a72de
 Homepage: https://c-ares.org/
 Description: Library for asynchronous DNS requests (including name resolves)
 
@@ -847,6 +847,22 @@ SHA256: 724cd0b4b05058bdf1dd616734a348e0b929b38a43be53cc163cf8e3acee87e6
 SHA512: 284ff35ff04590395be51f094bf3b363765a4d49003b9ece149fe10953dbb108058591df18bdcf3d42c98910a55f781e34e75b7c9dd62ecb9aac470f16e6cb91
 Homepage: https://github.com/bjarneo/cliamp
 Description: Retro terminal music player inspired by Winamp 2.x
+
+Package: codex
+Architecture: aarch64
+Version: 0.174.0
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Installed-Size: 334904
+Depends: git, libc++, openssl
+Recommends: ripgrep
+Filename: pool/main/codex_0.174.0_aarch64.deb
+Size: 85416492
+MD5sum: 1844549ad71f19882741c3daf442a44e
+SHA1: cd66e8d9fcc8be9df7a0e80d77a1028db8b47ffa
+SHA256: 1f2e9dc4e4e4e2f45872e691f8dc1c110abad46191e9cd630ba46bd0b38b2b4f
+SHA512: d3ba4ec5cf3de5fb26acc2ef8a9be26739f07df5069f4d9afb56281795232d48e4d5280202bd6fba27921fabe349fdf9b916e674c19ffc14dc59008a69ab0a4f
+Homepage: https://github.com/openai/codex
+Description: Lightweight coding agent that runs in your terminal
 
 Package: coreutils
 Architecture: aarch64
@@ -1435,6 +1451,21 @@ SHA256: 008dd1f02e2e87bc13b76f496e3936a0743d14dc71992ce2c5c88419a9a891c6
 SHA512: 862da77a544f14eaee7a04efa3dabbd7a0e244eaa3881686e6e887a18f59c47e7ffdde15ebfbe1d4d17cfe6c9ac567c452d027f3efae4ac4dca96c32b8597951
 Homepage: https://github.com/westes/flex
 Description: Fast lexical analyser generator
+
+Package: folio
+Architecture: aarch64
+Version: 0.8.7-1
+Maintainer: @termux
+Installed-Size: 6260
+Depends: qt6-qtbase, qt6-qtdeclarative, qt6-qtwayland, libc++, hicolor-icon-theme, qt6-qtimageformats, qt6-qtmultimedia, qt6-qtsvg, glib, fontconfig, libwayland, libarchive, xdg-utils, zlib
+Filename: pool/main/folio_0.8.7-1_aarch64.deb
+Size: 1493504
+MD5sum: c9043520176791dc0696b8bc80e688c7
+SHA1: 45114a44a806c15c5a38f7c03361cefa249702de
+SHA256: 432d64deac9613124fcc65adb23b10b30a8c2d4bf13d8767f1c43cc81e3ff233
+SHA512: e24e89aef9c39fce8bbdb308f854992d0cce546a1e4ca8ec919e91a9ee37c2ff482146af017d1f83d9e5b903d8d49f90f088f620e991ca306abfa80aee0d3025
+Homepage: https://github.com/omacom/folio
+Description: Omarchy's file manager
 
 Package: folio
 Architecture: aarch64
@@ -3041,6 +3072,21 @@ SHA512: c9677f96ca70100345febbd72d676eca036fb02209376d513712756defcfb99e49c95b6e
 Homepage: https://lame.sourceforge.io/
 Description: High quality MPEG Audio Layer III (MP3) encoder - frontend
 
+Package: layer-shell-qt
+Architecture: aarch64
+Version: 6.8.0+really6.7.5
+Maintainer: @termux
+Installed-Size: 312
+Depends: libc++, qt6-qtbase, qt6-qtdeclarative, libwayland
+Filename: pool/main/layer-shell-qt_6.8.0+really6.7.5_aarch64.deb
+Size: 35496
+MD5sum: 77d4bb62508bfa740f6a06fedcc50516
+SHA1: 59aed7f10fb02e97526e17afa6b1cac1f66a5717
+SHA256: ea4255dac0442523dad16c67d38da6da09e2937696a6bd76d7af9bd48264056a
+SHA512: b73e0fa6fd0d8ece34949dba65c1ab3f3ca12696bed38df76835f49d055c845796d3af4caa70ac386e38b87df5b75aea664c6f8978744f21d5c3ad0f800a1a01
+Homepage: https://invent.kde.org/plasma/layer-shell-qt
+Description: Qt component to allow applications to make use of the Wayland wl-layer-shell protocol
+
 Package: lazygit
 Architecture: aarch64
 Version: 0.67.0
@@ -3092,16 +3138,16 @@ Package: leptonica
 Architecture: aarch64
 Version: 1.87.0
 Maintainer: @termux
-Installed-Size: 3100
+Installed-Size: 3112
 Depends: giflib, libjpeg-turbo, libpng, libtiff, libwebp, openjpeg, zlib
 Breaks: leptonica-dev
 Replaces: leptonica-dev
 Filename: pool/main/leptonica_1.87.0_aarch64.deb
-Size: 939536
-MD5sum: 2a922208b5be3fc7df5a87f8e5a9f7b5
-SHA1: 39c9c70d26c670a074ce3cac414ddfc8bb50d442
-SHA256: be4b87eb0c177c54c2ea7403e74455e7b76bff29cdd38c573997617e79c07a5b
-SHA512: deb17fd55e84df2ddea29857ad789a2ea2714714fdae4e5122760150cf2ca32cad481e5e91a9e57c4d88ddc3139f18cd5acddc9c25e95f48172c3c71712b6cfc
+Size: 939740
+MD5sum: 254762965f29d4e54baef062c97589ee
+SHA1: 269c430ecae84bbd2f6dd466e536ef5f2c453572
+SHA256: 65a31a1638b729205c71471e29140371c221cdda3c0c31119cd8378c81dc726d
+SHA512: 32d93a882c9892d270e231c5958d96440a7efc8367539079dfa709d2f8acc621964947fac103826cd307c0f19f527ddf63464b5dd8dcee9bf526c4c3294a4b38
 Homepage: http://www.leptonica.com/
 Description: Library for image processing and image analysis
 
@@ -4083,6 +4129,20 @@ SHA256: 58b890e8557977ab5acbf2c1ca9c5864d9a80123848b898fdf28cfaf3ef58083
 SHA512: 0956fad824765b1e9172ceaa8318e82e2a59bced2084373d5dc45c18e1a422db7185b415afd4d62baf992d34213e196da9147b49469ff573cd497b10d039b339
 Homepage: https://sourceware.org/elfutils/
 Description: Library for debuginfod
+
+Package: libdeflate
+Architecture: aarch64
+Version: 1.27
+Maintainer: @termux
+Installed-Size: 388
+Filename: pool/main/libdeflate_1.27_aarch64.deb
+Size: 59484
+MD5sum: fee04525b41c6104b163648054a4d321
+SHA1: 2bc9435c77ec48004c7b7d4446b431df026b841e
+SHA256: ae74e3087da62201eeeb938dc1002f527639999059f4ccceb3ad7176264cbaec
+SHA512: 8e3d6795940fca3f7b4f45150867b8c59c00a6c2dcaf67dc4a1961d559efb00c7f9db1bec332e885db520402f04a07a79ff0484d4f68f65c0dbad23260435aca
+Homepage: https://github.com/ebiggers/libdeflate
+Description: C library for fast compression and decompression
 
 Package: libdisplay-info
 Architecture: aarch64
@@ -8831,6 +8891,26 @@ SHA512: 07e446c004d0adcd2984639ef72beb49db849eb247bc4d3558e02def461fbe0f0695df9c
 Homepage: https://nodejs.org/
 Description: Open Source, cross-platform JavaScript runtime environment
 
+Package: nodejs
+Architecture: aarch64
+Version: 26.14.0
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 51180
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib, libffi
+Recommends: npm
+Suggests: clang, make, pkg-config, python
+Conflicts: nodejs-lts, nodejs-current
+Breaks: nodejs-dev
+Replaces: nodejs-current, nodejs-dev
+Filename: pool/main/nodejs_26.14.0_aarch64.deb
+Size: 10592596
+MD5sum: c7fe58bce5e481f15758fb9346722c93
+SHA1: 7e8fc1a16e2250de1221930c3a8c13c839c424cd
+SHA256: b028723c1407a2ad7ed7841cde5200765a3e46590561143fafc6786756372b80
+SHA512: 146f8efc3f287b044d5939f378574d0a5c0e28031fda6d4dc15c4512f22ead2ad7fa2e1c1d5eebdfa69a7de73f78baa19d92d3d488c1b5ab9e029410acc4f964
+Homepage: https://nodejs.org/
+Description: Open Source, cross-platform JavaScript runtime environment
+
 Package: nss-utils
 Architecture: aarch64
 Version: 3.134
@@ -8859,6 +8939,38 @@ SHA256: 443a2eaddcffd1f3f045c947e34b2513bac3b13b616ee559950f386d2377bf8b
 SHA512: c422c8d8fc2e48d0ac43cc246892a865ac2413073943a7df7ebedd04971d83dc81d1d42d1297f3e78df84c513513fda9522459bcd5b5e6a30c7cebe2f43e6a4a
 Homepage: https://github.com/OCL-dev/ocl-icd
 Description: OpenCL ICD Loader
+
+Package: ollama-backend-vulkan
+Architecture: aarch64
+Version: 0.40.21
+Maintainer: @termux
+Installed-Size: 25664
+Depends: ollama (= 0.40.21)
+Recommends: vulkan-loader
+Suggests: vulkan-loader-generic, mesa-vulkan-icd-freedreno
+Filename: pool/main/ollama-backend-vulkan_0.40.21_aarch64.deb
+Size: 2793520
+MD5sum: 31f8aad76ceab6279db471d53a7c8518
+SHA1: 3718f8a33eedfc29ce6b7b661c38c50abdf086a8
+SHA256: 0456883b1ea313877bad46b96021d9bda8d9c7dc7997caf6522dcd0bd85284c8
+SHA512: 33e2b1a9e28a164ccff2d0d9dcac15fe59055e37b7028ee4428db64429f87de5f3bf6ac3b7885d2ddebad0ccc96a40c9f3486ad7ac53afd7df69c56646a249a8
+Homepage: https://ollama.com/
+Description: Vulkan Backend for Ollama
+
+Package: ollama
+Architecture: aarch64
+Version: 0.40.21
+Maintainer: @termux
+Installed-Size: 63704
+Depends: libandroid-spawn, libc++
+Filename: pool/main/ollama_0.40.21_aarch64.deb
+Size: 14486764
+MD5sum: df96f8e394a824e737b5e4e6db898d55
+SHA1: 072c0d61350b30d5a8ddcc429b12f76ce6519a46
+SHA256: 46e3a4b20b5360b0b3c6a713d497bf5a87db990925515bb311abbb18afd1e52c
+SHA512: 77df9022ae2bd09154234519a32504cb3a84353792725c76dd891c8f03d5742e101861c3fe34a81af486348167f5846e15a6b160c1d2fa8902f3eae15b50183b
+Homepage: https://ollama.com/
+Description: Get up and running with large language models
 
 Package: omacalc
 Architecture: aarch64
@@ -8919,6 +9031,21 @@ SHA256: 27534ab60ee79085330a048bd241e3e93afeaf30a7ee206dba5dbefc88a7f90d
 SHA512: 17dbbb613668fe4aa1118aa473d5f5f956c591c8e8a8f4e54bedc954f83ba5d094e482c1cb1990fa0796df15a81051c3a315edede8e5cbe5f3036e4722c28cf5
 Homepage: https://github.com/Vladymu55/omadroid-packages
 Description: EGL vendor for glvnd: OpenGL ES on Wayland through Android's own GPU driver (omadroid)
+
+Package: omasnap
+Architecture: aarch64
+Version: 1.27.0-1
+Maintainer: @termux
+Installed-Size: 2296
+Depends: layer-shell-qt, libc++, libdeflate, libwayland, qt6-qtbase, qt6-qtwayland, tesseract, wl-clipboard, xdg-utils
+Filename: pool/main/omasnap_1.27.0-1_aarch64.deb
+Size: 706836
+MD5sum: a77f13960b68b14a0fa4bfd8b755aa79
+SHA1: cdc8e662c24d3908e66a9765ca3488da063b8669
+SHA256: c13325d25c966a7a2fbc4f1c7e3979ba2ef5fb832f9be0cf32092dd6c00b5073
+SHA512: 83c2098f3bde226614ed9b81fe8f90de522fc6cae524484202547e1526eeaa24a49cc28c443b453705b660c8f1bbde0c443d5bc758c02028e954655a6ef160df
+Homepage: https://github.com/omacom/omasnap
+Description: Omarchy's native Wayland screenshot and annotation overlay
 
 Package: omaview
 Architecture: aarch64
@@ -10742,6 +10869,23 @@ SHA512: ed34bfc82609e867cb95192488f5b7b9a01ebfda8c4cafd7c59769d91faae69faa770ee9
 Homepage: https://termux.dev/
 Description: Basic system tools for Termux
 
+Package: tesseract
+Architecture: aarch64
+Version: 5.5.5
+Maintainer: @termux
+Installed-Size: 28632
+Depends: fontconfig, glib, harfbuzz, leptonica, libandroid-glob, libandroid-posix-semaphore, libarchive, libc++, libcairo, libcurl, libicu, pango
+Breaks: tesseract-dev
+Replaces: tesseract-dev
+Filename: pool/main/tesseract_5.5.5_aarch64.deb
+Size: 9756824
+MD5sum: 23589442265196fc1797861f2f3743e4
+SHA1: c978d5db3a0b744c423f9760e9e27b96b42b3d15
+SHA256: f4bd7a40a5b01467fb5d53346f6c0b7300d7fb9672ba8831717ee03354c96070
+SHA512: 1e291ff0c8151bd1ccdefff2c65cdc4c4865941a65074a49fcf25c783006abbed6d983fc5d5c9a41479caecb3cad6eaa5d37287adf2c4c748eaed67391120da6
+Homepage: https://github.com/tesseract-ocr/tesseract
+Description: Tesseract is probably the most accurate open source OCR engine available
+
 Package: texinfo
 Architecture: aarch64
 Version: 7.3
@@ -11336,14 +11480,14 @@ Package: wl-clipboard
 Architecture: aarch64
 Version: 2.3.0
 Maintainer: @termux
-Installed-Size: 232
+Installed-Size: 236
 Depends: libwayland, xdg-utils
 Filename: pool/main/wl-clipboard_2.3.0_aarch64.deb
-Size: 28716
-MD5sum: b3259e6dd77f4fff0d8616f284a2015a
-SHA1: 36be4906d2718a76073d460e3791697981ed4310
-SHA256: a8b1d92a6050fef1eb301b6ef110bbcdd107783f788689b21c585f137c439e3c
-SHA512: 71d1d1dc0508eb0fde82e9e4822834c0bcfa2f15689fc6863da838fb625e0c1f80d15b7cf68f5145c59d8f9f4f7508b79d4c712469b6f21c265f58eed8d13df2
+Size: 28364
+MD5sum: fae156ea2612f99dcf06c9d37ed6b5b5
+SHA1: a1a132b045edcd98fdf7d515cffacf69da77328a
+SHA256: 6e7569bd9cf808c3652a137ac4c38bb60469a2a1b183bbe90b872d8dd4bdb927
+SHA512: e9b18d108bf2dd26ab15a29e8921dca776df7866f51d54d944d7b46e3689997a96cee58f9f6441482fc1688760fcbb85fcfc5ec5a13b18e1a9139928e7bfd7ac
 Homepage: https://github.com/bugaevc/wl-clipboard
 Description: Command-line copy/paste utilities for Wayland
 
@@ -11645,6 +11789,21 @@ MD5sum: db1ca6e67ac680d84d52d0153cf0aaa3
 SHA1: 464171d503f6c98c71dc1ce99eb433020ac71540
 SHA256: dafef15d2ed9fbb0e7ed7dac90bec92c76bcd8da12df79242eddb3ff41abc914
 SHA512: d2e4b15f7bdda1b87c0b25c1f85ab49488c10e3a593381ad766bd6fe48e857a61036b5e56df4da8542be318c79b32adae1db63983e9d93c8d07c49eccf15ea40
+Homepage: https://www.freedesktop.org/wiki/Software/xdg-utils/
+Description: A set of simple scripts that provide basic desktop integration functions for any Free Desktop
+
+Package: xdg-utils
+Architecture: all
+Version: 1.2.1-3
+Maintainer: @termux
+Installed-Size: 364
+Depends: desktop-file-utils, file, make, perl, shared-mime-info, which, xorg-xprop
+Filename: pool/main/xdg-utils_1.2.1-3_all.deb
+Size: 54460
+MD5sum: 4d0c2d4826149f59e13fb01d4a31f8a6
+SHA1: 65a3a1c1bf605d29334fcba2e2db22b832d43509
+SHA256: 287cc074356381508b83a41b6e29871e8f5872b4961ef69002993d5684450a32
+SHA512: 481c3606cb7a5328d1bce450d4dca79f05a254b0498c1b7f50b95938d7d0b22b48de32c2eb04dd38ee529759bb13becec9207fa32e63cc21df52883c7d56b9bd
 Homepage: https://www.freedesktop.org/wiki/Software/xdg-utils/
 Description: A set of simple scripts that provide basic desktop integration functions for any Free Desktop
 
